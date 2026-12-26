@@ -776,7 +776,7 @@ parmak sayısı; rn-taklit View onResponder* destekler; hızlı kaydırma sayfa 
   sorar: 200 + güncelleme kimliği = APK bunu alır. Bağlandıktan sonra android 200 döndü. Güncelleme açılışta iner, bir sonraki açılışta çalışır.
 - STABLE AUDIO 3 SES SETİ (26-27 Aralık 2026, Murat "baştan sona ful set olarak stable audio dan ses efektlerini üret"): 306 ayrı ses (assets/efekt'in
   müzik dışındaki 341 dosyası) yeniden üretildi; kredisiz, bu ortamda (github Stability-AI/stable-audio-3 optimized/tflite, medium + same-l). Dosya adları ve
-  sesler.js aynı; düzeyler eski sesin düzeyine eşitlendi. `stable-audio` dalında; main'e Murat dinleyip onaylayınca alınır. Eski set: commit e5989fc assets/efekt.
+  sesler.js aynı; düzeyler eski sesin düzeyine eşitlendi. Murat "Ekle" dedi (27 Aralık): main'e alındı ve yayınlandı. Eski set: commit e5989fc assets/efekt.
   araclar/stable-audio: liste*.txt (tarifler; aday no 1-4 liste, 11-13 liste-ek ve -ortam, 21-25 liste-ek3), toplu.py (üretim), puan.py (en iyi parçayı bulur, CLAP uyumu;
   model Xenova/larger_clap_general dosyaları curl ile), sec.py (elle.txt "<ad> <aday no>" ezer), secilen.json, yerlestir.py <aday> secilen.json <eski sesler> [ad ...].
   Aynı tarif + no aynı sesi yeniden üretir. Zayıf olabilir: yarasa, devekuşu, kutup ayısı, keşif, kritik, zebra alarmı, mavi balina. KULAKLA DİNLENMEDİ, telefonda denenmedi.
