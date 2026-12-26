@@ -1,0 +1,17 @@
+# Zayıf çıkan ortamlar için ikinci tarifler (aday no 11 ve üstü)
+ortam_sibirya_gece|ortam|31|Gentle wind in pine trees at night, distant owl hooting
+ortam_hint_gunduz|ortam|31|Tropical forest birds singing in the daytime in India
+ortam_borneo_gunduz|ortam|31|Jungle ambience with cicadas and birds, daytime
+ortam_calilik_gunduz|ortam|31|Australian bush birds, daytime ambience
+ortam_yagmur|ortam|31|Rain falling steadily on leaves
+ortam_yellowstone_gece|ortam|31|Crickets at night in a forest, soft wind
+ortam_magara|ortam|31|Water dripping in a cave with reverb
+ortam_gunduz|ortam|31|African savannah birds and insects, daytime ambience
+ortam_gayzer|ortam|31|Boiling water bubbling and steam, hot spring
+ortam_dag|ortam|31|Misty mountain forest birds with light wind in the leaves
+ortam_bataklik|ortam|31|Swamp ambience with frogs and marsh birds
+ortam_kayalik|ortam|31|Wind whistling between rocks
+ortam_bozkir_gece|ortam|31|Crickets in dry grass at night with light breeze
+ortam_amazon_gunduz|ortam|31|Rainforest birds and insects, daytime jungle ambience
+ortam_madagaskar_gunduz|ortam|31|Tropical forest daytime, birds chirping and insects
+ortam_safak|ortam|31|Dawn chorus, birds singing

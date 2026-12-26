@@ -1,0 +1,88 @@
+# Zayıf çıkanlar için ikinci tarifler (aday no 11 ve üstü)
+h_alarm_zebra|gundelik|4|Horse snorting loudly, sudden startled snort, close up
+h_alarm_impala|gundelik|4|Deer snorting alarm, sharp nasal blow, close up
+kritik|ui|1.5|Tribal drum, two fast loud hits
+kesif|ui|2.5|Kalimba playing a short happy phrase
+tukuxi|hayvan|6|Dolphin whistles and clicks underwater
+rhesus|hayvan|6|Monkeys screeching and chattering
+hintfili|hayvan|6|Elephant trumpeting
+fil|hayvan|6|Elephant trumpet, loud, zoo recording
+tel_sok|nesne|3|Metal wire cutters snipping wire
+carpma|ui|1|Body bumping into wood, dull thump
+k_yerBoynuzgagasi|kucuk|7|Deep low bird booming hoots, like an owl
+samur|hayvan|6|Ferret hissing and chattering
+kosu_hafif_ot|kosu|5|Running footsteps in grass, light and fast
+kosu_agir_ot|kosu|5|Heavy horse galloping on turf
+kosu_pati_ot|kosu|5|Dog running fast on grass, panting free, rustling
+kosu_toynak_ot|kosu|5|Horse gallop on grass field
+kosu_pati_toprak|kosu|5|Dog running on gravel path, quick paws
+menu_sinir|ui|0.8|Low wooden thud, two quick knocks
+menu_geri|ui|0.8|Soft low wooden knock
+orka|hayvan|6|Orca killer whale call
+kanguru|hayvan|6|Animal hissing and coughing growl
+akbaba|hayvan|6|Vulture bird hissing and grunting
+bizon|hayvan|6|Bull bellowing deeply, snorting
+gaur|hayvan|6|Bull lowing and snorting
+numune_sise|nesne|2|Glass bottle cork popped in, glass clink
+dron_kalkis|nesne|4|Drone quadcopter taking off
+dron_dongu|dongu|10|Quadcopter drone flying, buzzing propellers
+motor|dongu|10|Car engine running, truck idling steady
+h_yavru_aslan|gundelik|5|Kitten growling and mewing
+miskgeyigi|hayvan|6|Deer snort and squeak
+k_papirusGonolegi|kucuk|7|Tropical bird whistling clear notes
+k_telliTurna|kucuk|7|Cranes calling
+k_kralEider|kucuk|7|Eider ducks cooing
+yarasa|hayvan|6|Bats squeaking
+faregeyigi|hayvan|6|Fast tapping of small hooves on leaves
+k_agustosBocegi|kucuk|7|Cicada
+k_hintAgustosBocegi|kucuk|7|Cicadas buzzing in the tropics
+weddellfoku|hayvan|6|Weddell seal underwater
+k_kolobus|kucuk|7|Monkey roaring croak in the forest
+topi|hayvan|6|Antelope snort
+kongoni|hayvan|6|Cow like antelope grunt and snort
+imparatorpengueni|hayvan|6|Emperor penguins calling
+adelipengueni|hayvan|6|Penguins calling
+karleopari|hayvan|6|Cat yowling loudly, mating call, outdoors
+k_misirKazi|kucuk|7|Geese honking
+ayay|hayvan|6|Strange small animal creaking cry at night
+mavibalina|hayvan|6|Whale song underwater, deep low
+gronlandbalinasi|hayvan|6|Whale song underwater
+adim_camur|adim|8|Walking in mud, squelchy footsteps
+adim_buz|adim|8|Footsteps on ice and crunchy frozen snow
+adim_yaprak|adim|8|Footsteps on dry leaves in the forest
+beluga|hayvan|6|Beluga whale
+karaca|hayvan|6|Roe deer bark
+uakari|hayvan|6|Monkey laughing cackle
+barasingha|hayvan|6|Deer calling, bellowing in the rut
+tuzak_kur|nesne|3|Metal cage latch and spring clicks
+karaayi|hayvan|6|Bear growling
+k_cobanaldatan|kucuk|7|Nightjar calling at night
+langur|hayvan|6|Monkey hooting loudly in the forest
+k_cuceFiravunfaresi|kucuk|7|Meerkats chirping and chattering
+k_ular|kucuk|7|Partridge calling in the mountains
+cengel|hayvan|6|Chamois whistle
+dzeren|hayvan|6|Goat bleating
+k_dagHorozu|kucuk|7|Black grouse lekking, bubbling and hissing
+k_devekusu|kucuk|7|Ostrich booming
+rakunkopegi|hayvan|6|Dog whining and growling
+k_galago|kucuk|7|Bushbaby call at night
+kurtporsugu|hayvan|6|Fierce animal growling and snarling
+tembelayi|hayvan|6|Bear snorting and sniffing loudly
+kapi_bin|nesne|3|Car door opening and closing
+kiziltilki|hayvan|6|Fox screaming at night
+k_gergedanBoynuzgaga|kucuk|7|Hornbill calling in the jungle
+h_fil_hortum|gundelik|6|Water sucked up and sprayed, elephant drinking
+k_vervet|kucuk|7|Small monkeys chattering alarm
+manati|hayvan|6|Dolphin squeaks underwater
+altincakal|hayvan|6|Jackals howling at night
+k_karKirazkusu|kucuk|7|Small bird singing, clear warble
+puma|hayvan|6|Mountain lion screaming
+hedef|ui|1|Glockenspiel single note
+mors|hayvan|6|Walrus
+kutuptilkisi|hayvan|6|Fox barking
+mongoz|hayvan|6|Lemurs grunting
+gergedan|hayvan|6|Rhino snorting
+hortumlumaymun|hayvan|6|Monkey honking calls in the jungle
+gronlandfoku|hayvan|6|Seal pup crying
+tasma|nesne|3|Buckle clasp click and leather strap
+sifaka|hayvan|6|Lemur calling

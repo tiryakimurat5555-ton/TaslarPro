@@ -1,0 +1,2450 @@
+{
+"adelipengueni": {
+"no": "adelipengueni_2",
+"sinif": "hayvan",
+"bas": 2.65,
+"son": 5.27,
+"puan": 0.362,
+"clap": 0.362
+},
+"adim_buz": {
+"no": "adim_buz_12",
+"sinif": "adim",
+"bas": 0,
+"son": 8.0,
+"puan": 0.398,
+"clap": 0.41
+},
+"adim_camur": {
+"no": "adim_camur_13",
+"sinif": "adim",
+"bas": 0,
+"son": 8.0,
+"puan": 0.337,
+"clap": 0.337
+},
+"adim_kar": {
+"no": "adim_kar_2",
+"sinif": "adim",
+"bas": 0,
+"son": 8.0,
+"puan": 0.465,
+"clap": 0.469
+},
+"adim_kaya": {
+"no": "adim_kaya_3",
+"sinif": "adim",
+"bas": 0,
+"son": 8.0,
+"puan": 0.351,
+"clap": 0.351
+},
+"adim_magara": {
+"no": "adim_magara_1",
+"sinif": "adim",
+"bas": 0,
+"son": 8.0,
+"puan": 0.537,
+"clap": 0.537
+},
+"adim_ot": {
+"no": "adim_ot_4",
+"sinif": "adim",
+"bas": 0,
+"son": 8.0,
+"puan": 0.469,
+"clap": 0.469
+},
+"adim_su": {
+"no": "adim_su_3",
+"sinif": "adim",
+"bas": 0,
+"son": 8.0,
+"puan": 0.382,
+"clap": 0.382
+},
+"adim_toprak": {
+"no": "adim_toprak_2",
+"sinif": "adim",
+"bas": 0,
+"son": 8.0,
+"puan": 0.44,
+"clap": 0.44
+},
+"adim_yaprak": {
+"no": "adim_yaprak_11",
+"sinif": "adim",
+"bas": 0,
+"son": 8.0,
+"puan": 0.418,
+"clap": 0.418
+},
+"aguti": {
+"no": "aguti_1",
+"sinif": "hayvan",
+"bas": 2.84,
+"son": 5.46,
+"puan": 0.402,
+"clap": 0.402
+},
+"akbaba": {
+"no": "akbaba_13",
+"sinif": "hayvan",
+"bas": 2.19,
+"son": 4.44,
+"puan": 0.359,
+"clap": 0.359
+},
+"altin": {
+"no": "altin_2",
+"sinif": "ui",
+"bas": 0.19,
+"son": 1.1,
+"puan": 0.305,
+"clap": 0.401
+},
+"altincakal": {
+"no": "altincakal_2",
+"sinif": "hayvan",
+"bas": 3.09,
+"son": 5.28,
+"puan": 0.338,
+"clap": 0.355
+},
+"argali": {
+"no": "argali_2",
+"sinif": "hayvan",
+"bas": 3.24,
+"son": 5.24,
+"puan": 0.499,
+"clap": 0.499
+},
+"aslan": {
+"no": "aslan_1",
+"sinif": "hayvan",
+"bas": 2.88,
+"son": 4.57,
+"puan": 0.446,
+"clap": 0.446
+},
+"ayay": {
+"no": "ayay_2",
+"sinif": "hayvan",
+"bas": 3.01,
+"son": 5.24,
+"puan": 0.248,
+"clap": 0.248
+},
+"babun": {
+"no": "babun_1",
+"sinif": "hayvan",
+"bas": 0.32,
+"son": 2.94,
+"puan": 0.316,
+"clap": 0.316
+},
+"barasingha": {
+"no": "barasingha_12",
+"sinif": "hayvan",
+"bas": 0.26,
+"son": 2.88,
+"puan": 0.35,
+"clap": 0.35
+},
+"beluga": {
+"no": "beluga_12",
+"sinif": "hayvan",
+"bas": 0.77,
+"son": 3.39,
+"puan": 0.348,
+"clap": 0.359
+},
+"bilbi": {
+"no": "bilbi_1",
+"sinif": "hayvan",
+"bas": 0.88,
+"son": 2.88,
+"puan": 0.387,
+"clap": 0.387
+},
+"bildirim_gorev": {
+"no": "bildirim_gorev_1",
+"sinif": "ui",
+"bas": 0,
+"son": 1.14,
+"puan": 0.483,
+"clap": 0.493
+},
+"bildirim_mesaj": {
+"no": "bildirim_mesaj_3",
+"sinif": "ui",
+"bas": 0,
+"son": 0.61,
+"puan": 0.413,
+"clap": 0.413
+},
+"binturong": {
+"no": "binturong_1",
+"sinif": "hayvan",
+"bas": 0.53,
+"son": 3.15,
+"puan": 0.36,
+"clap": 0.36
+},
+"bizon": {
+"no": "bizon_2",
+"sinif": "hayvan",
+"bas": 0.95,
+"son": 3.57,
+"puan": 0.354,
+"clap": 0.354
+},
+"bozayi": {
+"no": "bozayi_1",
+"sinif": "hayvan",
+"bas": 2.92,
+"son": 5.28,
+"puan": 0.464,
+"clap": 0.464
+},
+"bulutluleopar": {
+"no": "bulutluleopar_2",
+"sinif": "hayvan",
+"bas": 2.99,
+"son": 5.19,
+"puan": 0.523,
+"clap": 0.523
+},
+"carpma": {
+"no": "carpma_12",
+"sinif": "ui",
+"bas": 0.08,
+"son": 0.28,
+"puan": 0.208,
+"clap": 0.208
+},
+"catalboynuz": {
+"no": "catalboynuz_1",
+"sinif": "hayvan",
+"bas": 1.53,
+"son": 3.89,
+"puan": 0.379,
+"clap": 0.379
+},
+"cengel": {
+"no": "cengel_12",
+"sinif": "hayvan",
+"bas": 2.7,
+"son": 5.32,
+"puan": 0.407,
+"clap": 0.407
+},
+"ceylan": {
+"no": "ceylan_1",
+"sinif": "hayvan",
+"bas": 4.12,
+"son": 5.09,
+"puan": 0.372,
+"clap": 0.372
+},
+"cita": {
+"no": "cita_2",
+"sinif": "hayvan",
+"bas": 0.15,
+"son": 2.71,
+"puan": 0.367,
+"clap": 0.367
+},
+"cital": {
+"no": "cital_1",
+"sinif": "hayvan",
+"bas": 2.02,
+"son": 4.64,
+"puan": 0.322,
+"clap": 0.322
+},
+"cizgilisirtlan": {
+"no": "cizgilisirtlan_2",
+"sinif": "hayvan",
+"bas": 0.22,
+"son": 2.84,
+"puan": 0.355,
+"clap": 0.355
+},
+"coyote": {
+"no": "coyote_1",
+"sinif": "hayvan",
+"bas": 0.47,
+"son": 2.6,
+"puan": 0.41,
+"clap": 0.41
+},
+"dagkecisi": {
+"no": "dagkecisi_1",
+"sinif": "hayvan",
+"bas": 1.71,
+"son": 4.33,
+"puan": 0.388,
+"clap": 0.388
+},
+"deklansor": {
+"no": "deklansor_3",
+"sinif": "nesne",
+"bas": 0,
+"son": 1.0,
+"puan": 0.366,
+"clap": 0.397
+},
+"deve": {
+"no": "deve_1",
+"sinif": "hayvan",
+"bas": 0.2,
+"son": 2.82,
+"puan": 0.386,
+"clap": 0.386
+},
+"devsican": {
+"no": "devsican_25",
+"sinif": "hayvan",
+"bas": 0.18,
+"son": 2.64,
+"puan": 0.355,
+"clap": 0.419
+},
+"dhole": {
+"no": "dhole_1",
+"sinif": "hayvan",
+"bas": 2.17,
+"son": 4.78,
+"puan": 0.387,
+"clap": 0.387
+},
+"dingo": {
+"no": "dingo_2",
+"sinif": "hayvan",
+"bas": 0.23,
+"son": 2.85,
+"puan": 0.444,
+"clap": 0.444
+},
+"domuz": {
+"no": "domuz_2",
+"sinif": "hayvan",
+"bas": 0.07,
+"son": 2.59,
+"puan": 0.394,
+"clap": 0.394
+},
+"donus_tik": {
+"no": "donus_tik_4",
+"sinif": "ui",
+"bas": 0,
+"son": 0.65,
+"puan": 0.406,
+"clap": 0.426
+},
+"dortboynuzlu": {
+"no": "dortboynuzlu_1",
+"sinif": "hayvan",
+"bas": 0.2,
+"son": 2.82,
+"puan": 0.401,
+"clap": 0.401
+},
+"dron_dongu": {
+"no": "dron_dongu_4",
+"sinif": "dongu",
+"bas": 0,
+"son": 10.0,
+"puan": 0.382,
+"clap": 0.397
+},
+"dron_inis": {
+"no": "dron_inis_1",
+"sinif": "nesne",
+"bas": 0,
+"son": 4.0,
+"puan": 0.312,
+"clap": 0.312
+},
+"dron_kalkis": {
+"no": "dron_kalkis_4",
+"sinif": "nesne",
+"bas": 0,
+"son": 4.0,
+"puan": 0.285,
+"clap": 0.285
+},
+"durbun_odak": {
+"no": "durbun_odak_1",
+"sinif": "nesne",
+"bas": 0,
+"son": 1.5,
+"puan": 0.326,
+"clap": 0.375
+},
+"dzeren": {
+"no": "dzeren_2",
+"sinif": "hayvan",
+"bas": 3.78,
+"son": 5.64,
+"puan": 0.359,
+"clap": 0.359
+},
+"eland": {
+"no": "eland_1",
+"sinif": "hayvan",
+"bas": 3.05,
+"son": 5.44,
+"puan": 0.416,
+"clap": 0.416
+},
+"emu": {
+"no": "emu_1",
+"sinif": "hayvan",
+"bas": 0.23,
+"son": 2.85,
+"puan": 0.409,
+"clap": 0.409
+},
+"etkinles": {
+"no": "etkinles_3",
+"sinif": "ui",
+"bas": 0,
+"son": 0.8,
+"puan": 0.489,
+"clap": 0.489
+},
+"faregeyigi": {
+"no": "faregeyigi_12",
+"sinif": "hayvan",
+"bas": 0.06,
+"son": 2.67,
+"puan": 0.291,
+"clap": 0.291
+},
+"fener_tik": {
+"no": "fener_tik_3",
+"sinif": "ui",
+"bas": 0,
+"son": 0.8,
+"puan": 0.392,
+"clap": 0.392
+},
+"fermuar": {
+"no": "fermuar_4",
+"sinif": "nesne",
+"bas": 0,
+"son": 2.0,
+"puan": 0.425,
+"clap": 0.425
+},
+"fil": {
+"no": "fil_2",
+"sinif": "hayvan",
+"bas": 0.8,
+"son": 3.16,
+"puan": 0.374,
+"clap": 0.374
+},
+"filfoku": {
+"no": "filfoku_1",
+"sinif": "hayvan",
+"bas": 1.34,
+"son": 3.96,
+"puan": 0.484,
+"clap": 0.484
+},
+"fok": {
+"no": "fok_1",
+"sinif": "hayvan",
+"bas": 1.54,
+"son": 3.93,
+"puan": 0.407,
+"clap": 0.407
+},
+"fossa": {
+"no": "fossa_1",
+"sinif": "hayvan",
+"bas": 0.36,
+"son": 1.93,
+"puan": 0.355,
+"clap": 0.355
+},
+"gaur": {
+"no": "gaur_12",
+"sinif": "hayvan",
+"bas": 0.39,
+"son": 3.01,
+"puan": 0.447,
+"clap": 0.447
+},
+"gergedan": {
+"no": "gergedan_11",
+"sinif": "hayvan",
+"bas": 0.26,
+"son": 1.7,
+"puan": 0.464,
+"clap": 0.464
+},
+"gnu": {
+"no": "gnu_1",
+"sinif": "hayvan",
+"bas": 4.91,
+"son": 5.58,
+"puan": 0.443,
+"clap": 0.443
+},
+"gok": {
+"no": "gok_4",
+"sinif": "nesne",
+"bas": 0,
+"son": 9.0,
+"puan": 0.479,
+"clap": 0.479
+},
+"gok_uzak": {
+"no": "gok_uzak_1",
+"sinif": "nesne",
+"bas": 0,
+"son": 7.0,
+"puan": 0.307,
+"clap": 0.307
+},
+"goral": {
+"no": "goral_2",
+"sinif": "hayvan",
+"bas": 1.66,
+"son": 4.28,
+"puan": 0.433,
+"clap": 0.433
+},
+"gronlandbalinasi": {
+"no": "gronlandbalinasi_13",
+"sinif": "hayvan",
+"bas": 0.19,
+"son": 2.81,
+"puan": 0.25,
+"clap": 0.25
+},
+"gronlandfoku": {
+"no": "gronlandfoku_11",
+"sinif": "hayvan",
+"bas": 0.21,
+"son": 2.26,
+"puan": 0.385,
+"clap": 0.385
+},
+"gunesayisi": {
+"no": "gunesayisi_1",
+"sinif": "hayvan",
+"bas": 3.07,
+"son": 5.04,
+"puan": 0.3,
+"clap": 0.3
+},
+"h_alarm_impala": {
+"no": "h_alarm_impala_13",
+"sinif": "gundelik",
+"bas": 0.57,
+"son": 3.47,
+"puan": 0.421,
+"clap": 0.421
+},
+"h_alarm_zebra": {
+"no": "h_alarm_zebra_4",
+"sinif": "gundelik",
+"bas": 1.21,
+"son": 3.2,
+"puan": 0.218,
+"clap": 0.218
+},
+"h_bogusma": {
+"no": "h_bogusma_2",
+"sinif": "gundelik",
+"bas": 0.93,
+"son": 4.71,
+"puan": 0.405,
+"clap": 0.405
+},
+"h_fil_hortum": {
+"no": "h_fil_hortum_4",
+"sinif": "gundelik",
+"bas": 0.71,
+"son": 4.55,
+"puan": 0.403,
+"clap": 0.403
+},
+"h_otlama": {
+"no": "h_otlama_1",
+"sinif": "gundelik",
+"bas": 1.37,
+"son": 5.25,
+"puan": 0.488,
+"clap": 0.488
+},
+"h_sirtlan_les": {
+"no": "h_sirtlan_les_4",
+"sinif": "gundelik",
+"bas": 0.11,
+"son": 3.99,
+"puan": 0.316,
+"clap": 0.316
+},
+"h_suIcme": {
+"no": "h_suIcme_2",
+"sinif": "gundelik",
+"bas": 0.07,
+"son": 3.95,
+"puan": 0.458,
+"clap": 0.458
+},
+"h_suaygiri_su": {
+"no": "h_suaygiri_su_4",
+"sinif": "gundelik",
+"bas": 0.31,
+"son": 4.19,
+"puan": 0.463,
+"clap": 0.463
+},
+"h_timsah_dalis": {
+"no": "h_timsah_dalis_1",
+"sinif": "gundelik",
+"bas": 0.11,
+"son": 3.99,
+"puan": 0.433,
+"clap": 0.433
+},
+"h_yavru_aslan": {
+"no": "h_yavru_aslan_2",
+"sinif": "gundelik",
+"bas": 0.6,
+"son": 3.58,
+"puan": 0.228,
+"clap": 0.228
+},
+"h_yavru_fil": {
+"no": "h_yavru_fil_3",
+"sinif": "gundelik",
+"bas": 0.02,
+"son": 3.88,
+"puan": 0.427,
+"clap": 0.445
+},
+"h_yavru_zebra": {
+"no": "h_yavru_zebra_3",
+"sinif": "gundelik",
+"bas": 0.02,
+"son": 3.9,
+"puan": 0.525,
+"clap": 0.525
+},
+"halkakuyruk": {
+"no": "halkakuyruk_1",
+"sinif": "hayvan",
+"bas": 0.34,
+"son": 2.96,
+"puan": 0.374,
+"clap": 0.374
+},
+"hata": {
+"no": "hata_2",
+"sinif": "ui",
+"bas": 0,
+"son": 0.45,
+"puan": 0.426,
+"clap": 0.426
+},
+"hedef": {
+"no": "hedef_11",
+"sinif": "ui",
+"bas": 0,
+"son": 0.57,
+"puan": 0.419,
+"clap": 0.419
+},
+"hedef_onde": {
+"no": "hedef_onde_2",
+"sinif": "ui",
+"bas": 0,
+"son": 0.67,
+"puan": 0.465,
+"clap": 0.465
+},
+"hintfili": {
+"no": "hintfili_23",
+"sinif": "hayvan",
+"bas": 0.65,
+"son": 3.27,
+"puan": 0.335,
+"clap": 0.351
+},
+"hintleopari": {
+"no": "hintleopari_2",
+"sinif": "hayvan",
+"bas": 1.24,
+"son": 2.81,
+"puan": 0.481,
+"clap": 0.481
+},
+"hortumlumaymun": {
+"no": "hortumlumaymun_13",
+"sinif": "hayvan",
+"bas": 2.93,
+"son": 5.43,
+"puan": 0.412,
+"clap": 0.412
+},
+"impala": {
+"no": "impala_2",
+"sinif": "hayvan",
+"bas": 0.27,
+"son": 1.66,
+"puan": 0.413,
+"clap": 0.413
+},
+"imparatorpengueni": {
+"no": "imparatorpengueni_2",
+"sinif": "hayvan",
+"bas": 0.87,
+"son": 3.49,
+"puan": 0.38,
+"clap": 0.38
+},
+"jaguar": {
+"no": "jaguar_2",
+"sinif": "hayvan",
+"bas": 2.29,
+"son": 4.77,
+"puan": 0.362,
+"clap": 0.362
+},
+"jenerator": {
+"no": "jenerator_4",
+"sinif": "dongu",
+"bas": 0,
+"son": 14.0,
+"puan": 0.362,
+"clap": 0.362
+},
+"k_agacDamani": {
+"no": "k_agacDamani_2",
+"sinif": "kucuk",
+"bas": 4.02,
+"son": 6.02,
+"puan": 0.455,
+"clap": 0.455
+},
+"k_agustosBocegi": {
+"no": "k_agustosBocegi_23",
+"sinif": "kucuk",
+"bas": 1.41,
+"son": 4.97,
+"puan": 0.286,
+"clap": 0.31
+},
+"k_alacaYalicapkini": {
+"no": "k_alacaYalicapkini_1",
+"sinif": "kucuk",
+"bas": 2.29,
+"son": 5.84,
+"puan": 0.381,
+"clap": 0.381
+},
+"k_ara": {
+"no": "k_ara_2",
+"sinif": "kucuk",
+"bas": 1.07,
+"son": 4.48,
+"puan": 0.4,
+"clap": 0.4
+},
+"k_asyaKoeli": {
+"no": "k_asyaKoeli_1",
+"sinif": "kucuk",
+"bas": 2.88,
+"son": 6.4,
+"puan": 0.419,
+"clap": 0.419
+},
+"k_avSaksagani": {
+"no": "k_avSaksagani_2",
+"sinif": "kucuk",
+"bas": 0.93,
+"son": 4.51,
+"puan": 0.365,
+"clap": 0.365
+},
+"k_balikBaykusu": {
+"no": "k_balikBaykusu_1",
+"sinif": "kucuk",
+"bas": 0.97,
+"son": 4.37,
+"puan": 0.52,
+"clap": 0.52
+},
+"k_becTavugu": {
+"no": "k_becTavugu_1",
+"sinif": "kucuk",
+"bas": 0.02,
+"son": 3.6,
+"puan": 0.407,
+"clap": 0.407
+},
+"k_bernacleKazi": {
+"no": "k_bernacleKazi_2",
+"sinif": "kucuk",
+"bas": 3.23,
+"son": 6.32,
+"puan": 0.416,
+"clap": 0.416
+},
+"k_bogaKurbagasi": {
+"no": "k_bogaKurbagasi_1",
+"sinif": "kucuk",
+"bas": 2.81,
+"son": 5.62,
+"puan": 0.383,
+"clap": 0.383
+},
+"k_bozkirCekirgesi": {
+"no": "k_bozkirCekirgesi_1",
+"sinif": "kucuk",
+"bas": 2.65,
+"son": 6.22,
+"puan": 0.382,
+"clap": 0.482
+},
+"k_cobanaldatan": {
+"no": "k_cobanaldatan_12",
+"sinif": "kucuk",
+"bas": 3.71,
+"son": 6.79,
+"puan": 0.352,
+"clap": 0.352
+},
+"k_cuceFiravunfaresi": {
+"no": "k_cuceFiravunfaresi_13",
+"sinif": "kucuk",
+"bas": 0.76,
+"son": 4.34,
+"puan": 0.302,
+"clap": 0.302
+},
+"k_dagHorozu": {
+"no": "k_dagHorozu_2",
+"sinif": "kucuk",
+"bas": 1.85,
+"son": 5.4,
+"puan": 0.356,
+"clap": 0.356
+},
+"k_devekusu": {
+"no": "k_devekusu_22",
+"sinif": "kucuk",
+"bas": 1.17,
+"son": 4.75,
+"puan": 0.209,
+"clap": 0.209
+},
+"k_galago": {
+"no": "k_galago_12",
+"sinif": "kucuk",
+"bas": 2.33,
+"son": 3.14,
+"puan": 0.458,
+"clap": 0.458
+},
+"k_gergedanBoynuzgaga": {
+"no": "k_gergedanBoynuzgaga_2",
+"sinif": "kucuk",
+"bas": 1.12,
+"son": 4.7,
+"puan": 0.327,
+"clap": 0.327
+},
+"k_goAway": {
+"no": "k_goAway_1",
+"sinif": "kucuk",
+"bas": 0.11,
+"son": 3.68,
+"puan": 0.45,
+"clap": 0.45
+},
+"k_guneyDevPetreli": {
+"no": "k_guneyDevPetreli_2",
+"sinif": "kucuk",
+"bas": 0.33,
+"son": 3.82,
+"puan": 0.356,
+"clap": 0.356
+},
+"k_guneyKutupKarabatagi": {
+"no": "k_guneyKutupKarabatagi_1",
+"sinif": "kucuk",
+"bas": 3.33,
+"son": 6.12,
+"puan": 0.309,
+"clap": 0.309
+},
+"k_hintAgustosBocegi": {
+"no": "k_hintAgustosBocegi_2",
+"sinif": "kucuk",
+"bas": 3.2,
+"son": 4.8,
+"puan": 0.296,
+"clap": 0.355
+},
+"k_hintKukusu": {
+"no": "k_hintKukusu_1",
+"sinif": "kucuk",
+"bas": 2.52,
+"son": 6.01,
+"puan": 0.406,
+"clap": 0.406
+},
+"k_ibibik": {
+"no": "k_ibibik_2",
+"sinif": "kucuk",
+"bas": 3.37,
+"son": 5.88,
+"puan": 0.517,
+"clap": 0.517
+},
+"k_kakadu": {
+"no": "k_kakadu_1",
+"sinif": "kucuk",
+"bas": 4.03,
+"son": 6.17,
+"puan": 0.45,
+"clap": 0.45
+},
+"k_kamisKurbagasi": {
+"no": "k_kamisKurbagasi_1",
+"sinif": "kucuk",
+"bas": 1.79,
+"son": 5.31,
+"puan": 0.338,
+"clap": 0.338
+},
+"k_karBaykusu": {
+"no": "k_karBaykusu_1",
+"sinif": "kucuk",
+"bas": 3.15,
+"son": 6.3,
+"puan": 0.447,
+"clap": 0.447
+},
+"k_karKirazkusu": {
+"no": "k_karKirazkusu_11",
+"sinif": "kucuk",
+"bas": 0.24,
+"son": 3.82,
+"puan": 0.386,
+"clap": 0.386
+},
+"k_karPetreli": {
+"no": "k_karPetreli_2",
+"sinif": "kucuk",
+"bas": 2.78,
+"son": 6.19,
+"puan": 0.394,
+"clap": 0.394
+},
+"k_karaAgackakan": {
+"no": "k_karaAgackakan_1",
+"sinif": "kucuk",
+"bas": 0,
+"son": 3.55,
+"puan": 0.615,
+"clap": 0.615
+},
+"k_karaSirtliCakal": {
+"no": "k_karaSirtliCakal_1",
+"sinif": "kucuk",
+"bas": 2.25,
+"son": 5.83,
+"puan": 0.401,
+"clap": 0.401
+},
+"k_kayaHyraksi": {
+"no": "k_kayaHyraksi_1",
+"sinif": "kucuk",
+"bas": 0.43,
+"son": 3.97,
+"puan": 0.304,
+"clap": 0.304
+},
+"k_kirmiziBoyunluDalgic": {
+"no": "k_kirmiziBoyunluDalgic_1",
+"sinif": "kucuk",
+"bas": 0.3,
+"son": 3.51,
+"puan": 0.462,
+"clap": 0.462
+},
+"k_kolobus": {
+"no": "k_kolobus_11",
+"sinif": "kucuk",
+"bas": 0.29,
+"son": 3.84,
+"puan": 0.334,
+"clap": 0.334
+},
+"k_kookaburra": {
+"no": "k_kookaburra_1",
+"sinif": "kucuk",
+"bas": 0.05,
+"son": 3.63,
+"puan": 0.394,
+"clap": 0.394
+},
+"k_kralEider": {
+"no": "k_kralEider_22",
+"sinif": "kucuk",
+"bas": 2.88,
+"son": 6.23,
+"puan": 0.313,
+"clap": 0.313
+},
+"k_kucukAlk": {
+"no": "k_kucukAlk_1",
+"sinif": "kucuk",
+"bas": 3.24,
+"son": 5.95,
+"puan": 0.342,
+"clap": 0.342
+},
+"k_kutupSumrusu": {
+"no": "k_kutupSumrusu_1",
+"sinif": "kucuk",
+"bas": 1.04,
+"son": 4.36,
+"puan": 0.305,
+"clap": 0.305
+},
+"k_kuzgun": {
+"no": "k_kuzgun_1",
+"sinif": "kucuk",
+"bas": 0.57,
+"son": 4.15,
+"puan": 0.399,
+"clap": 0.399
+},
+"k_lemming": {
+"no": "k_lemming_1",
+"sinif": "kucuk",
+"bas": 0.13,
+"son": 3.71,
+"puan": 0.52,
+"clap": 0.52
+},
+"k_maviTurako": {
+"no": "k_maviTurako_1",
+"sinif": "kucuk",
+"bas": 0.05,
+"son": 3.63,
+"puan": 0.321,
+"clap": 0.321
+},
+"k_misirKazi": {
+"no": "k_misirKazi_11",
+"sinif": "kucuk",
+"bas": 0.35,
+"son": 3.92,
+"puan": 0.308,
+"clap": 0.308
+},
+"k_muhabbetKusu": {
+"no": "k_muhabbetKusu_1",
+"sinif": "kucuk",
+"bas": 0,
+"son": 3.56,
+"puan": 0.316,
+"clap": 0.316
+},
+"k_pabucGaga": {
+"no": "k_pabucGaga_1",
+"sinif": "kucuk",
+"bas": 4.38,
+"son": 6.67,
+"puan": 0.308,
+"clap": 0.308
+},
+"k_papirusGonolegi": {
+"no": "k_papirusGonolegi_11",
+"sinif": "kucuk",
+"bas": 3.24,
+"son": 6.81,
+"puan": 0.437,
+"clap": 0.437
+},
+"k_puhu": {
+"no": "k_puhu_2",
+"sinif": "kucuk",
+"bas": 3.01,
+"son": 6.1,
+"puan": 0.484,
+"clap": 0.484
+},
+"k_sakalliFok": {
+"no": "k_sakalliFok_1",
+"sinif": "kucuk",
+"bas": 0.09,
+"son": 3.67,
+"puan": 0.3,
+"clap": 0.3
+},
+"k_suKaratavugu": {
+"no": "k_suKaratavugu_2",
+"sinif": "kucuk",
+"bas": 1.27,
+"son": 4.08,
+"puan": 0.374,
+"clap": 0.374
+},
+"k_sykesMaymunu": {
+"no": "k_sykesMaymunu_1",
+"sinif": "kucuk",
+"bas": 2.79,
+"son": 6.37,
+"puan": 0.31,
+"clap": 0.31
+},
+"k_tacliTurna": {
+"no": "k_tacliTurna_2",
+"sinif": "kucuk",
+"bas": 4.89,
+"son": 5.29,
+"puan": 0.37,
+"clap": 0.37
+},
+"k_tarbagan": {
+"no": "k_tarbagan_2",
+"sinif": "kucuk",
+"bas": 0.07,
+"son": 3.65,
+"puan": 0.394,
+"clap": 0.394
+},
+"k_tavusKusu": {
+"no": "k_tavusKusu_1",
+"sinif": "kucuk",
+"bas": 3.81,
+"son": 6.02,
+"puan": 0.432,
+"clap": 0.432
+},
+"k_telliTurna": {
+"no": "k_telliTurna_12",
+"sinif": "kucuk",
+"bas": 0.37,
+"son": 3.79,
+"puan": 0.247,
+"clap": 0.316
+},
+"k_turako": {
+"no": "k_turako_2",
+"sinif": "kucuk",
+"bas": 2.38,
+"son": 5.9,
+"puan": 0.383,
+"clap": 0.383
+},
+"k_ucParmakliMarti": {
+"no": "k_ucParmakliMarti_1",
+"sinif": "kucuk",
+"bas": 1.88,
+"son": 5.46,
+"puan": 0.406,
+"clap": 0.406
+},
+"k_ular": {
+"no": "k_ular_13",
+"sinif": "kucuk",
+"bas": 3.12,
+"son": 5.73,
+"puan": 0.344,
+"clap": 0.344
+},
+"k_vervet": {
+"no": "k_vervet_2",
+"sinif": "kucuk",
+"bas": 2.68,
+"son": 6.26,
+"puan": 0.327,
+"clap": 0.327
+},
+"k_yerBoynuzgagasi": {
+"no": "k_yerBoynuzgagasi_24",
+"sinif": "kucuk",
+"bas": 5.42,
+"son": 6.85,
+"puan": 0.363,
+"clap": 0.363
+},
+"kamburbalina": {
+"no": "kamburbalina_2",
+"sinif": "hayvan",
+"bas": 0.01,
+"son": 2.63,
+"puan": 0.369,
+"clap": 0.369
+},
+"kamp_ates": {
+"no": "kamp_ates_1",
+"sinif": "dongu",
+"bas": 0,
+"son": 18.0,
+"puan": 0.461,
+"clap": 0.461
+},
+"kanguru": {
+"no": "kanguru_13",
+"sinif": "hayvan",
+"bas": 1.21,
+"son": 3.82,
+"puan": 0.259,
+"clap": 0.259
+},
+"kapi_bin": {
+"no": "kapi_bin_3",
+"sinif": "nesne",
+"bas": 0,
+"son": 3.0,
+"puan": 0.325,
+"clap": 0.325
+},
+"kapi_in": {
+"no": "kapi_in_2",
+"sinif": "nesne",
+"bas": 0,
+"son": 2.0,
+"puan": 0.44,
+"clap": 0.44
+},
+"kapibara": {
+"no": "kapibara_1",
+"sinif": "hayvan",
+"bas": 1.29,
+"son": 3.29,
+"puan": 0.352,
+"clap": 0.352
+},
+"kaplan": {
+"no": "kaplan_2",
+"sinif": "hayvan",
+"bas": 0.14,
+"son": 1.81,
+"puan": 0.408,
+"clap": 0.408
+},
+"kapucinfok": {
+"no": "kapucinfok_1",
+"sinif": "hayvan",
+"bas": 1.72,
+"son": 3.34,
+"puan": 0.413,
+"clap": 0.413
+},
+"karaayi": {
+"no": "karaayi_13",
+"sinif": "hayvan",
+"bas": 0.22,
+"son": 2.36,
+"puan": 0.395,
+"clap": 0.395
+},
+"karaca": {
+"no": "karaca_12",
+"sinif": "hayvan",
+"bas": 2.72,
+"son": 5.3,
+"puan": 0.362,
+"clap": 0.362
+},
+"karakulak": {
+"no": "karakulak_1",
+"sinif": "hayvan",
+"bas": 3.71,
+"son": 5.33,
+"puan": 0.406,
+"clap": 0.406
+},
+"karleopari": {
+"no": "karleopari_2",
+"sinif": "hayvan",
+"bas": 0.15,
+"son": 2.77,
+"puan": 0.37,
+"clap": 0.37
+},
+"kartal": {
+"no": "kartal_2",
+"sinif": "hayvan",
+"bas": 2.59,
+"son": 5.21,
+"puan": 0.507,
+"clap": 0.507
+},
+"kayit_bas": {
+"no": "kayit_bas_4",
+"sinif": "ui",
+"bas": 0.02,
+"son": 0.34,
+"puan": 0.494,
+"clap": 0.494
+},
+"kayit_bit": {
+"no": "kayit_bit_4",
+"sinif": "ui",
+"bas": 0,
+"son": 0.38,
+"puan": 0.332,
+"clap": 0.332
+},
+"kesif": {
+"no": "kesif_4",
+"sinif": "ui",
+"bas": 0,
+"son": 1.47,
+"puan": 0.121,
+"clap": 0.121
+},
+"kizilgeyik": {
+"no": "kizilgeyik_1",
+"sinif": "hayvan",
+"bas": 0.57,
+"son": 3.19,
+"puan": 0.479,
+"clap": 0.479
+},
+"kiziltilki": {
+"no": "kiziltilki_13",
+"sinif": "hayvan",
+"bas": 3.39,
+"son": 5.46,
+"puan": 0.388,
+"clap": 0.388
+},
+"koala": {
+"no": "koala_1",
+"sinif": "hayvan",
+"bas": 0.52,
+"son": 3.14,
+"puan": 0.356,
+"clap": 0.356
+},
+"kongoni": {
+"no": "kongoni_1",
+"sinif": "hayvan",
+"bas": 0.28,
+"son": 2.9,
+"puan": 0.309,
+"clap": 0.309
+},
+"kosu_agir_ot": {
+"no": "kosu_agir_ot_13",
+"sinif": "kosu",
+"bas": 0.65,
+"son": 2.73,
+"puan": 0.437,
+"clap": 0.437
+},
+"kosu_agir_su": {
+"no": "kosu_agir_su_4",
+"sinif": "kosu",
+"bas": 0.06,
+"son": 2.34,
+"puan": 0.496,
+"clap": 0.496
+},
+"kosu_agir_toprak": {
+"no": "kosu_agir_toprak_4",
+"sinif": "kosu",
+"bas": 2.7,
+"son": 4.53,
+"puan": 0.358,
+"clap": 0.358
+},
+"kosu_hafif_ot": {
+"no": "kosu_hafif_ot_11",
+"sinif": "kosu",
+"bas": 0.01,
+"son": 2.29,
+"puan": 0.402,
+"clap": 0.402
+},
+"kosu_hafif_su": {
+"no": "kosu_hafif_su_3",
+"sinif": "kosu",
+"bas": 1.49,
+"son": 3.51,
+"puan": 0.4,
+"clap": 0.4
+},
+"kosu_hafif_toprak": {
+"no": "kosu_hafif_toprak_1",
+"sinif": "kosu",
+"bas": 1.49,
+"son": 3.65,
+"puan": 0.378,
+"clap": 0.378
+},
+"kosu_pati_ot": {
+"no": "kosu_pati_ot_12",
+"sinif": "kosu",
+"bas": 0.01,
+"son": 2.27,
+"puan": 0.348,
+"clap": 0.348
+},
+"kosu_pati_su": {
+"no": "kosu_pati_su_2",
+"sinif": "kosu",
+"bas": 0.41,
+"son": 2.69,
+"puan": 0.475,
+"clap": 0.475
+},
+"kosu_pati_toprak": {
+"no": "kosu_pati_toprak_2",
+"sinif": "kosu",
+"bas": 0.06,
+"son": 2.25,
+"puan": 0.331,
+"clap": 0.331
+},
+"kosu_toynak_ot": {
+"no": "kosu_toynak_ot_11",
+"sinif": "kosu",
+"bas": 0.62,
+"son": 2.85,
+"puan": 0.386,
+"clap": 0.386
+},
+"kosu_toynak_su": {
+"no": "kosu_toynak_su_1",
+"sinif": "kosu",
+"bas": 0.11,
+"son": 2.37,
+"puan": 0.399,
+"clap": 0.399
+},
+"kosu_toynak_toprak": {
+"no": "kosu_toynak_toprak_3",
+"sinif": "kosu",
+"bas": 0.17,
+"son": 2.44,
+"puan": 0.348,
+"clap": 0.348
+},
+"kritik": {
+"no": "kritik_11",
+"sinif": "ui",
+"bas": 0.01,
+"son": 1.39,
+"puan": 0.061,
+"clap": 0.115
+},
+"kulan": {
+"no": "kulan_2",
+"sinif": "hayvan",
+"bas": 0.44,
+"son": 2.69,
+"puan": 0.381,
+"clap": 0.381
+},
+"kuol": {
+"no": "kuol_1",
+"sinif": "hayvan",
+"bas": 0.19,
+"son": 2.81,
+"puan": 0.351,
+"clap": 0.373
+},
+"kurek": {
+"no": "kurek_2",
+"sinif": "nesne",
+"bas": 0,
+"son": 3.0,
+"puan": 0.34,
+"clap": 0.34
+},
+"kurklufok": {
+"no": "kurklufok_1",
+"sinif": "hayvan",
+"bas": 1.66,
+"son": 4.17,
+"puan": 0.313,
+"clap": 0.315
+},
+"kurtporsugu": {
+"no": "kurtporsugu_13",
+"sinif": "hayvan",
+"bas": 1.55,
+"son": 4.17,
+"puan": 0.327,
+"clap": 0.327
+},
+"kutupayisi": {
+"no": "kutupayisi_1",
+"sinif": "hayvan",
+"bas": 0.54,
+"son": 3.16,
+"puan": 0.306,
+"clap": 0.306
+},
+"kutupkurdu": {
+"no": "kutupkurdu_1",
+"sinif": "hayvan",
+"bas": 0.04,
+"son": 2.66,
+"puan": 0.452,
+"clap": 0.452
+},
+"kutuptavsani": {
+"no": "kutuptavsani_1",
+"sinif": "hayvan",
+"bas": 1.2,
+"son": 3.72,
+"puan": 0.34,
+"clap": 0.34
+},
+"kutuptilkisi": {
+"no": "kutuptilkisi_13",
+"sinif": "hayvan",
+"bas": 0.51,
+"son": 3.13,
+"puan": 0.404,
+"clap": 0.404
+},
+"langur": {
+"no": "langur_11",
+"sinif": "hayvan",
+"bas": 0,
+"son": 2.6,
+"puan": 0.413,
+"clap": 0.413
+},
+"leopar": {
+"no": "leopar_1",
+"sinif": "hayvan",
+"bas": 0.91,
+"son": 3.53,
+"puan": 0.486,
+"clap": 0.486
+},
+"leoparfoku": {
+"no": "leoparfoku_1",
+"sinif": "hayvan",
+"bas": 0.83,
+"son": 3.42,
+"puan": 0.433,
+"clap": 0.433
+},
+"manati": {
+"no": "manati_13",
+"sinif": "hayvan",
+"bas": 2.14,
+"son": 4.73,
+"puan": 0.307,
+"clap": 0.307
+},
+"manda": {
+"no": "manda_2",
+"sinif": "hayvan",
+"bas": 0.31,
+"son": 2.5,
+"puan": 0.509,
+"clap": 0.509
+},
+"mavibalina": {
+"no": "mavibalina_13",
+"sinif": "hayvan",
+"bas": 0,
+"son": 2.61,
+"puan": 0.27,
+"clap": 0.353
+},
+"menu_geri": {
+"no": "menu_geri_24",
+"sinif": "ui",
+"bas": 0,
+"son": 0.45,
+"puan": 0.347,
+"clap": 0.347
+},
+"menu_odak": {
+"no": "menu_odak_3",
+"sinif": "ui",
+"bas": 0,
+"son": 0.8,
+"puan": 0.379,
+"clap": 0.379
+},
+"menu_sec": {
+"no": "menu_sec_4",
+"sinif": "ui",
+"bas": 0,
+"son": 0.59,
+"puan": 0.394,
+"clap": 0.394
+},
+"menu_sinir": {
+"no": "menu_sinir_21",
+"sinif": "ui",
+"bas": 0.04,
+"son": 0.66,
+"puan": 0.244,
+"clap": 0.244
+},
+"minke": {
+"no": "minke_1",
+"sinif": "hayvan",
+"bas": 1.75,
+"son": 4.36,
+"puan": 0.32,
+"clap": 0.32
+},
+"mirza": {
+"no": "mirza_2",
+"sinif": "hayvan",
+"bas": 0.31,
+"son": 2.81,
+"puan": 0.421,
+"clap": 0.421
+},
+"miskgeyigi": {
+"no": "miskgeyigi_12",
+"sinif": "hayvan",
+"bas": 2.25,
+"son": 4.63,
+"puan": 0.467,
+"clap": 0.467
+},
+"miskokuzu": {
+"no": "miskokuzu_1",
+"sinif": "hayvan",
+"bas": 0.17,
+"son": 2.03,
+"puan": 0.466,
+"clap": 0.466
+},
+"mogolkurdu": {
+"no": "mogolkurdu_1",
+"sinif": "hayvan",
+"bas": 1.46,
+"son": 3.36,
+"puan": 0.427,
+"clap": 0.427
+},
+"mongoz": {
+"no": "mongoz_1",
+"sinif": "hayvan",
+"bas": 3.22,
+"son": 5.75,
+"puan": 0.292,
+"clap": 0.292
+},
+"mors": {
+"no": "mors_2",
+"sinif": "hayvan",
+"bas": 2.79,
+"son": 5.15,
+"puan": 0.361,
+"clap": 0.361
+},
+"motor": {
+"no": "motor_24",
+"sinif": "dongu",
+"bas": 0,
+"son": 10.0,
+"puan": 0.362,
+"clap": 0.363
+},
+"muntjak": {
+"no": "muntjak_1",
+"sinif": "hayvan",
+"bas": 2.43,
+"son": 4.86,
+"puan": 0.383,
+"clap": 0.383
+},
+"nilgay": {
+"no": "nilgay_1",
+"sinif": "hayvan",
+"bas": 2.88,
+"son": 5.39,
+"puan": 0.441,
+"clap": 0.441
+},
+"numune_sise": {
+"no": "numune_sise_12",
+"sinif": "nesne",
+"bas": 0,
+"son": 2.0,
+"puan": 0.291,
+"clap": 0.291
+},
+"odak": {
+"no": "odak_1",
+"sinif": "ui",
+"bas": 0,
+"son": 0.16,
+"puan": 0.455,
+"clap": 0.455
+},
+"orangutan": {
+"no": "orangutan_2",
+"sinif": "hayvan",
+"bas": 0.22,
+"son": 2.84,
+"puan": 0.388,
+"clap": 0.388
+},
+"oriks": {
+"no": "oriks_2",
+"sinif": "hayvan",
+"bas": 2.9,
+"son": 5.15,
+"puan": 0.518,
+"clap": 0.518
+},
+"orka": {
+"no": "orka_11",
+"sinif": "hayvan",
+"bas": 0.09,
+"son": 2.71,
+"puan": 0.35,
+"clap": 0.35
+},
+"ortam_aksam": {
+"no": "ortam_aksam_1",
+"sinif": "ortam",
+"bas": 0,
+"son": 31.0,
+"puan": 0.478,
+"clap": 0.478
+},
+"ortam_amazon_gece": {
+"no": "ortam_amazon_gece_2",
+"sinif": "ortam",
+"bas": 0,
+"son": 31.0,
+"puan": 0.468,
+"clap": 0.468
+},
+"ortam_amazon_gunduz": {
+"no": "ortam_amazon_gunduz_12",
+"sinif": "ortam",
+"bas": 0,
+"son": 31.0,
+"puan": 0.431,
+"clap": 0.45
+},
+"ortam_antarktika": {
+"no": "ortam_antarktika_1",
+"sinif": "ortam",
+"bas": 0,
+"son": 31.0,
+"puan": 0.515,
+"clap": 0.515
+},
+"ortam_bataklik": {
+"no": "ortam_bataklik_11",
+"sinif": "ortam",
+"bas": 0,
+"son": 31.0,
+"puan": 0.454,
+"clap": 0.454
+},
+"ortam_billabong": {
+"no": "ortam_billabong_2",
+"sinif": "ortam",
+"bas": 0,
+"son": 31.0,
+"puan": 0.471,
+"clap": 0.471
+},
+"ortam_borneo_gece": {
+"no": "ortam_borneo_gece_1",
+"sinif": "ortam",
+"bas": 0,
+"son": 31.0,
+"puan": 0.53,
+"clap": 0.53
+},
+"ortam_borneo_gunduz": {
+"no": "ortam_borneo_gunduz_11",
+"sinif": "ortam",
+"bas": 0,
+"son": 31.0,
+"puan": 0.397,
+"clap": 0.397
+},
+"ortam_bozkir_gece": {
+"no": "ortam_bozkir_gece_12",
+"sinif": "ortam",
+"bas": 0,
+"son": 31.0,
+"puan": 0.388,
+"clap": 0.408
+},
+"ortam_bozkir_gunduz": {
+"no": "ortam_bozkir_gunduz_1",
+"sinif": "ortam",
+"bas": 0,
+"son": 31.0,
+"puan": 0.381,
+"clap": 0.381
+},
+"ortam_calilik_gece": {
+"no": "ortam_calilik_gece_2",
+"sinif": "ortam",
+"bas": 0,
+"son": 31.0,
+"puan": 0.535,
+"clap": 0.535
+},
+"ortam_calilik_gunduz": {
+"no": "ortam_calilik_gunduz_1",
+"sinif": "ortam",
+"bas": 0,
+"son": 31.0,
+"puan": 0.27,
+"clap": 0.27
+},
+"ortam_dag": {
+"no": "ortam_dag_12",
+"sinif": "ortam",
+"bas": 0,
+"son": 31.0,
+"puan": 0.367,
+"clap": 0.367
+},
+"ortam_dere": {
+"no": "ortam_dere_2",
+"sinif": "ortam",
+"bas": 0,
+"son": 31.0,
+"puan": 0.498,
+"clap": 0.498
+},
+"ortam_galeri": {
+"no": "ortam_galeri_2",
+"sinif": "ortam",
+"bas": 0,
+"son": 31.0,
+"puan": 0.435,
+"clap": 0.435
+},
+"ortam_gayzer": {
+"no": "ortam_gayzer_11",
+"sinif": "ortam",
+"bas": 0,
+"son": 31.0,
+"puan": 0.428,
+"clap": 0.428
+},
+"ortam_gece": {
+"no": "ortam_gece_1",
+"sinif": "ortam",
+"bas": 0,
+"son": 31.0,
+"puan": 0.506,
+"clap": 0.525
+},
+"ortam_gunduz": {
+"no": "ortam_gunduz_2",
+"sinif": "ortam",
+"bas": 0,
+"son": 31.0,
+"puan": 0.358,
+"clap": 0.36
+},
+"ortam_hint_gece": {
+"no": "ortam_hint_gece_2",
+"sinif": "ortam",
+"bas": 0,
+"son": 31.0,
+"puan": 0.447,
+"clap": 0.449
+},
+"ortam_hint_gunduz": {
+"no": "ortam_hint_gunduz_11",
+"sinif": "ortam",
+"bas": 0,
+"son": 31.0,
+"puan": 0.334,
+"clap": 0.334
+},
+"ortam_kackar_gece": {
+"no": "ortam_kackar_gece_2",
+"sinif": "ortam",
+"bas": 0,
+"son": 31.0,
+"puan": 0.454,
+"clap": 0.454
+},
+"ortam_kackar_gunduz": {
+"no": "ortam_kackar_gunduz_2",
+"sinif": "ortam",
+"bas": 0,
+"son": 31.0,
+"puan": 0.391,
+"clap": 0.391
+},
+"ortam_kayalik": {
+"no": "ortam_kayalik_1",
+"sinif": "ortam",
+"bas": 0,
+"son": 31.0,
+"puan": 0.332,
+"clap": 0.341
+},
+"ortam_kusyari": {
+"no": "ortam_kusyari_1",
+"sinif": "ortam",
+"bas": 0,
+"son": 31.0,
+"puan": 0.506,
+"clap": 0.506
+},
+"ortam_kutup": {
+"no": "ortam_kutup_1",
+"sinif": "ortam",
+"bas": 0,
+"son": 31.0,
+"puan": 0.492,
+"clap": 0.531
+},
+"ortam_kutup_buz": {
+"no": "ortam_kutup_buz_2",
+"sinif": "ortam",
+"bas": 0,
+"son": 31.0,
+"puan": 0.346,
+"clap": 0.352
+},
+"ortam_kutup_deniz": {
+"no": "ortam_kutup_deniz_1",
+"sinif": "ortam",
+"bas": 0,
+"son": 31.0,
+"puan": 0.428,
+"clap": 0.428
+},
+"ortam_madagaskar_gece": {
+"no": "ortam_madagaskar_gece_2",
+"sinif": "ortam",
+"bas": 0,
+"son": 31.0,
+"puan": 0.525,
+"clap": 0.525
+},
+"ortam_madagaskar_gunduz": {
+"no": "ortam_madagaskar_gunduz_12",
+"sinif": "ortam",
+"bas": 0,
+"son": 31.0,
+"puan": 0.449,
+"clap": 0.449
+},
+"ortam_magara": {
+"no": "ortam_magara_12",
+"sinif": "ortam",
+"bas": 0,
+"son": 31.0,
+"puan": 0.471,
+"clap": 0.497
+},
+"ortam_nehir": {
+"no": "ortam_nehir_1",
+"sinif": "ortam",
+"bas": 0,
+"son": 31.0,
+"puan": 0.411,
+"clap": 0.411
+},
+"ortam_penguen": {
+"no": "ortam_penguen_2",
+"sinif": "ortam",
+"bas": 0,
+"son": 31.0,
+"puan": 0.44,
+"clap": 0.44
+},
+"ortam_safak": {
+"no": "ortam_safak_1",
+"sinif": "ortam",
+"bas": 0,
+"son": 31.0,
+"puan": 0.363,
+"clap": 0.363
+},
+"ortam_sibirya_gece": {
+"no": "ortam_sibirya_gece_11",
+"sinif": "ortam",
+"bas": 0,
+"son": 31.0,
+"puan": 0.426,
+"clap": 0.426
+},
+"ortam_sibirya_gunduz": {
+"no": "ortam_sibirya_gunduz_1",
+"sinif": "ortam",
+"bas": 0,
+"son": 31.0,
+"puan": 0.389,
+"clap": 0.389
+},
+"ortam_tipi": {
+"no": "ortam_tipi_2",
+"sinif": "ortam",
+"bas": 0,
+"son": 31.0,
+"puan": 0.503,
+"clap": 0.538
+},
+"ortam_tuzla": {
+"no": "ortam_tuzla_2",
+"sinif": "ortam",
+"bas": 0,
+"son": 31.0,
+"puan": 0.474,
+"clap": 0.474
+},
+"ortam_yagmur": {
+"no": "ortam_yagmur_12",
+"sinif": "ortam",
+"bas": 0,
+"son": 31.0,
+"puan": 0.411,
+"clap": 0.411
+},
+"ortam_yangin": {
+"no": "ortam_yangin_2",
+"sinif": "ortam",
+"bas": 0,
+"son": 31.0,
+"puan": 0.513,
+"clap": 0.513
+},
+"ortam_yellowstone_gece": {
+"no": "ortam_yellowstone_gece_11",
+"sinif": "ortam",
+"bas": 0,
+"son": 31.0,
+"puan": 0.315,
+"clap": 0.352
+},
+"ortam_yellowstone_gunduz": {
+"no": "ortam_yellowstone_gunduz_2",
+"sinif": "ortam",
+"bas": 0,
+"son": 31.0,
+"puan": 0.431,
+"clap": 0.431
+},
+"oselo": {
+"no": "oselo_1",
+"sinif": "hayvan",
+"bas": 0.11,
+"son": 2.28,
+"puan": 0.316,
+"clap": 0.316
+},
+"paka": {
+"no": "paka_1",
+"sinif": "hayvan",
+"bas": 0.14,
+"son": 2.76,
+"puan": 0.403,
+"clap": 0.403
+},
+"pembeyunus": {
+"no": "pembeyunus_2",
+"sinif": "hayvan",
+"bas": 2.31,
+"son": 4.93,
+"puan": 0.395,
+"clap": 0.395
+},
+"perentie": {
+"no": "perentie_2",
+"sinif": "hayvan",
+"bas": 0.13,
+"son": 2.43,
+"puan": 0.557,
+"clap": 0.557
+},
+"porsuk": {
+"no": "porsuk_2",
+"sinif": "hayvan",
+"bas": 0,
+"son": 2.59,
+"puan": 0.436,
+"clap": 0.436
+},
+"puma": {
+"no": "puma_12",
+"sinif": "hayvan",
+"bas": 3.7,
+"son": 5.78,
+"puan": 0.452,
+"clap": 0.452
+},
+"rakunkopegi": {
+"no": "rakunkopegi_1",
+"sinif": "hayvan",
+"bas": 0.04,
+"son": 2.66,
+"puan": 0.264,
+"clap": 0.264
+},
+"rengeyigi": {
+"no": "rengeyigi_1",
+"sinif": "hayvan",
+"bas": 2.42,
+"son": 5.04,
+"puan": 0.356,
+"clap": 0.356
+},
+"rhesus": {
+"no": "rhesus_23",
+"sinif": "hayvan",
+"bas": 0.21,
+"son": 2.83,
+"puan": 0.395,
+"clap": 0.395
+},
+"rossfoku": {
+"no": "rossfoku_1",
+"sinif": "hayvan",
+"bas": 2.06,
+"son": 4.68,
+"puan": 0.311,
+"clap": 0.311
+},
+"saiga": {
+"no": "saiga_1",
+"sinif": "hayvan",
+"bas": 2.54,
+"son": 5.11,
+"puan": 0.542,
+"clap": 0.542
+},
+"sambar": {
+"no": "sambar_2",
+"sinif": "hayvan",
+"bas": 4.18,
+"son": 5.32,
+"puan": 0.375,
+"clap": 0.375
+},
+"samur": {
+"no": "samur_2",
+"sinif": "hayvan",
+"bas": 1.99,
+"son": 4.59,
+"puan": 0.239,
+"clap": 0.239
+},
+"selale": {
+"no": "selale_3",
+"sinif": "dongu",
+"bas": 0,
+"son": 18.0,
+"puan": 0.462,
+"clap": 0.469
+},
+"seviye": {
+"no": "seviye_1",
+"sinif": "ui",
+"bas": 0,
+"son": 1.63,
+"puan": 0.493,
+"clap": 0.51
+},
+"sifaka": {
+"no": "sifaka_2",
+"sinif": "hayvan",
+"bas": 2.78,
+"son": 5.03,
+"puan": 0.347,
+"clap": 0.347
+},
+"sigin": {
+"no": "sigin_2",
+"sinif": "hayvan",
+"bas": 0.26,
+"son": 1.55,
+"puan": 0.471,
+"clap": 0.471
+},
+"sika": {
+"no": "sika_1",
+"sinif": "hayvan",
+"bas": 0.36,
+"son": 2.94,
+"puan": 0.412,
+"clap": 0.412
+},
+"sinir": {
+"no": "sinir_4",
+"sinif": "ui",
+"bas": 0.28,
+"son": 0.51,
+"puan": 0.384,
+"clap": 0.384
+},
+"sirtlan": {
+"no": "sirtlan_1",
+"sinif": "hayvan",
+"bas": 2.32,
+"son": 4.94,
+"puan": 0.415,
+"clap": 0.415
+},
+"sonar": {
+"no": "sonar_1",
+"sinif": "ui",
+"bas": 0,
+"son": 0.57,
+"puan": 0.397,
+"clap": 0.436
+},
+"suantilopu": {
+"no": "suantilopu_1",
+"sinif": "hayvan",
+"bas": 1.13,
+"son": 3.27,
+"puan": 0.466,
+"clap": 0.466
+},
+"suaygiri": {
+"no": "suaygiri_1",
+"sinif": "hayvan",
+"bas": 2.14,
+"son": 4.76,
+"puan": 0.343,
+"clap": 0.343
+},
+"susamuru": {
+"no": "susamuru_1",
+"sinif": "hayvan",
+"bas": 3.1,
+"son": 5.4,
+"puan": 0.408,
+"clap": 0.408
+},
+"takhi": {
+"no": "takhi_2",
+"sinif": "hayvan",
+"bas": 0.21,
+"son": 2.83,
+"puan": 0.477,
+"clap": 0.477
+},
+"tapir": {
+"no": "tapir_1",
+"sinif": "hayvan",
+"bas": 3.7,
+"son": 5.62,
+"puan": 0.342,
+"clap": 0.342
+},
+"tasma": {
+"no": "tasma_12",
+"sinif": "nesne",
+"bas": 0,
+"son": 3.0,
+"puan": 0.303,
+"clap": 0.366
+},
+"tel_sok": {
+"no": "tel_sok_25",
+"sinif": "nesne",
+"bas": 0,
+"son": 3.0,
+"puan": 0.155,
+"clap": 0.155
+},
+"telsiz": {
+"no": "telsiz_2",
+"sinif": "nesne",
+"bas": 0,
+"son": 2.5,
+"puan": 0.487,
+"clap": 0.505
+},
+"tembelayi": {
+"no": "tembelayi_12",
+"sinif": "hayvan",
+"bas": 0.04,
+"son": 2.66,
+"puan": 0.439,
+"clap": 0.439
+},
+"timsah": {
+"no": "timsah_1",
+"sinif": "hayvan",
+"bas": 3.25,
+"son": 4.71,
+"puan": 0.366,
+"clap": 0.366
+},
+"topi": {
+"no": "topi_11",
+"sinif": "hayvan",
+"bas": 4.12,
+"son": 5.37,
+"puan": 0.372,
+"clap": 0.372
+},
+"tukuxi": {
+"no": "tukuxi_13",
+"sinif": "hayvan",
+"bas": 3.47,
+"son": 4.7,
+"puan": 0.304,
+"clap": 0.306
+},
+"tuzak_kur": {
+"no": "tuzak_kur_11",
+"sinif": "nesne",
+"bas": 0,
+"son": 3.0,
+"puan": 0.348,
+"clap": 0.348
+},
+"uakari": {
+"no": "uakari_1",
+"sinif": "hayvan",
+"bas": 0.37,
+"son": 2.72,
+"puan": 0.24,
+"clap": 0.24
+},
+"uluyanmaymun": {
+"no": "uluyanmaymun_1",
+"sinif": "hayvan",
+"bas": 2.85,
+"son": 5.04,
+"puan": 0.401,
+"clap": 0.401
+},
+"vasak": {
+"no": "vasak_1",
+"sinif": "hayvan",
+"bas": 3.07,
+"son": 5.07,
+"puan": 0.391,
+"clap": 0.391
+},
+"video_kamera": {
+"no": "video_kamera_3",
+"sinif": "nesne",
+"bas": 0,
+"son": 1.5,
+"puan": 0.373,
+"clap": 0.436
+},
+"vombat": {
+"no": "vombat_1",
+"sinif": "hayvan",
+"bas": 0.23,
+"son": 2.84,
+"puan": 0.386,
+"clap": 0.386
+},
+"weddellfoku": {
+"no": "weddellfoku_2",
+"sinif": "hayvan",
+"bas": 4.92,
+"son": 5.76,
+"puan": 0.285,
+"clap": 0.285
+},
+"yabandomuzu": {
+"no": "yabandomuzu_1",
+"sinif": "hayvan",
+"bas": 4.48,
+"son": 5.68,
+"puan": 0.359,
+"clap": 0.359
+},
+"yabankecisi": {
+"no": "yabankecisi_1",
+"sinif": "hayvan",
+"bas": 0.52,
+"son": 1.42,
+"puan": 0.479,
+"clap": 0.479
+},
+"yabankopegi": {
+"no": "yabankopegi_2",
+"sinif": "hayvan",
+"bas": 2.93,
+"son": 5.55,
+"puan": 0.375,
+"clap": 0.375
+},
+"yagmur_baslangic": {
+"no": "yagmur_baslangic_1",
+"sinif": "nesne",
+"bas": 0,
+"son": 6.0,
+"puan": 0.434,
+"clap": 0.434
+},
+"yangin_citirti": {
+"no": "yangin_citirti_1",
+"sinif": "gundelik",
+"bas": 0,
+"son": 3.87,
+"puan": 0.423,
+"clap": 0.453
+},
+"yarasa": {
+"no": "yarasa_22",
+"sinif": "hayvan",
+"bas": 2.43,
+"son": 5.05,
+"puan": 0.289,
+"clap": 0.302
+},
+"yengecyiyenfok": {
+"no": "yengecyiyenfok_2",
+"sinif": "hayvan",
+"bas": 0.59,
+"son": 3.21,
+"puan": 0.402,
+"clap": 0.402
+},
+"yilan": {
+"no": "yilan_2",
+"sinif": "hayvan",
+"bas": 3.0,
+"son": 5.24,
+"puan": 0.5,
+"clap": 0.5
+},
+"zebra": {
+"no": "zebra_1",
+"sinif": "hayvan",
+"bas": 2.61,
+"son": 4.96,
+"puan": 0.385,
+"clap": 0.385
+},
+"zurafa": {
+"no": "zurafa_1",
+"sinif": "hayvan",
+"bas": 0.25,
+"son": 2.69,
+"puan": 0.529,
+"clap": 0.539
+}
+}

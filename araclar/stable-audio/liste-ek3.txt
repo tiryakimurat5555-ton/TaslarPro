@@ -1,0 +1,20 @@
+# Üçüncü tarifler (aday no 21 ve üstü)
+kritik|ui|1.5|Djembe hit, strong double strike
+kesif|ui|2.5|Thumb piano melody, mbira, bright arpeggio
+tel_sok|nesne|3|Pliers cutting metal wire
+carpma|ui|1|Thud
+menu_geri|ui|0.8|Knock on wood, single, soft
+menu_sinir|ui|0.8|Knocking on wood twice
+k_yerBoynuzgagasi|kucuk|7|Deep hooting bird, low pitched booming
+k_devekusu|kucuk|7|Low booming bird call, deep hoots
+h_alarm_zebra|gundelik|4|Horse snort
+h_yavru_aslan|gundelik|5|Kitten meowing
+k_kralEider|kucuk|7|Ducks on the water, soft cooing calls
+samur|hayvan|6|Small weasel animal squeaking and growling
+hintfili|hayvan|6|Elephant roaring and rumbling
+rhesus|hayvan|6|Monkeys screaming
+devsican|hayvan|6|Rats squeaking
+motor|dongu|10|Diesel engine idling
+yarasa|hayvan|6|Bat colony chirping in a cave
+k_agustosBocegi|kucuk|7|Cicadas chirping in summer
+dron_kalkis|nesne|4|Drone propellers spinning up

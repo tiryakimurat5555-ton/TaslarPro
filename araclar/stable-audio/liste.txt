@@ -1,0 +1,307 @@
+# ad | sınıf | süre | tarif  (Stable Audio 3 medium). Sınıf: hayvan, kucuk, gundelik, kosu, nesne, ui, adim, dongu, ortam
+aslan|hayvan|6|Lion roaring loudly, deep powerful roar, close up wildlife field recording
+leopar|hayvan|6|Leopard rasping sawing call, rough deep growl, close up wildlife recording
+cita|hayvan|6|Cheetah chirping, high bird like cat chirps, close up wildlife recording
+sirtlan|hayvan|6|Spotted hyena whooping call, rising whoop at night, wildlife recording
+cizgilisirtlan|hayvan|6|Hyena growling and cackling, low snarls, close up wildlife recording
+fil|hayvan|6|Elephant trumpeting loudly, single trumpet blast, close up wildlife recording
+hintfili|hayvan|6|Elephant deep rumble followed by a trumpet, close up wildlife recording
+zurafa|hayvan|6|Large animal snorting and huffing softly, deep nasal breath, close up
+zebra|hayvan|6|Zebra barking call, repeated high pitched braying barks, wildlife recording
+ceylan|hayvan|6|Gazelle short nasal snort and bleat, close up wildlife recording
+impala|hayvan|6|Impala rutting roar, deep grunting and snorting antelope, wildlife recording
+gnu|hayvan|6|Wildebeest grunting, low nasal moo grunts, wildlife recording
+manda|hayvan|6|Buffalo grunting and lowing deeply, close up animal recording
+domuz|hayvan|6|Warthog grunting and snorting, close up animal recording
+suaygiri|hayvan|6|Hippopotamus deep wheeze honk laugh, loud grunting, wildlife recording
+timsah|hayvan|6|Crocodile deep bellowing growl and hiss, close up wildlife recording
+gergedan|hayvan|6|Rhinoceros snorting and huffing heavily, close up wildlife recording
+kartal|hayvan|6|Eagle screaming cry, single bird of prey call, clean wildlife recording
+akbaba|hayvan|6|Vulture hissing and cackling, harsh raspy bird, close up
+babun|hayvan|6|Baboon loud bark, wahoo call, wildlife recording
+yabankopegi|hayvan|6|African wild dogs twittering and hooting softly, excited high pitched yelps, wildlife recording
+eland|hayvan|6|Large antelope low bark and grunt, close up animal recording
+topi|hayvan|6|Antelope snorting sharply, nasal alarm sneeze, close up animal recording
+kongoni|hayvan|6|Antelope snorting and quiet grunting, close up animal recording
+suantilopu|hayvan|6|Antelope deep snort and low bellow, close up animal recording
+oriks|hayvan|6|Oryx antelope low bellow and grunt, close up animal recording
+karakulak|hayvan|6|Wild cat hissing and growling, angry caracal, close up
+karaca|hayvan|6|Roe deer barking, hoarse loud barks in the forest, wildlife recording
+kutupayisi|hayvan|6|Polar bear growling and roaring, close up wildlife recording
+bozayi|hayvan|6|Grizzly bear roaring and growling, close up wildlife recording
+karaayi|hayvan|6|Black bear huffing and moaning growl, close up wildlife recording
+gunesayisi|hayvan|6|Small bear growling and barking roughly, close up
+tembelayi|hayvan|6|Sloth bear snorting, grunting and slurping, close up
+fok|hayvan|6|Seal grunting and snorting, close up wildlife recording
+gronlandfoku|hayvan|6|Seal pup crying, wailing like a baby, wildlife recording
+leoparfoku|hayvan|6|Underwater leopard seal singing, low eerie trill, hydrophone recording
+weddellfoku|hayvan|6|Underwater Weddell seal calls, descending electronic sounding trill, hydrophone recording
+rossfoku|hayvan|6|Underwater seal siren call, rising and falling eerie tone, hydrophone recording
+yengecyiyenfok|hayvan|6|Seal low groaning moan, hoarse growl, wildlife recording
+kurklufok|hayvan|6|Fur seal barking and whimpering, wildlife recording on a beach
+kapucinfok|hayvan|6|Large seal roaring and snorting through the nose, wildlife recording
+filfoku|hayvan|6|Elephant seal bull deep guttural roaring, belching rattle, wildlife recording
+mors|hayvan|6|Walrus grunting and bellowing, deep guttural, close up wildlife recording
+beluga|hayvan|6|Beluga whale chirps and whistles underwater, hydrophone recording
+orka|hayvan|6|Killer whale calls underwater, squealing pulsed calls, hydrophone recording
+minke|hayvan|6|Whale surfacing and blowing, loud breath from blowhole at sea
+kamburbalina|hayvan|6|Humpback whale song underwater, long moans, hydrophone recording
+mavibalina|hayvan|6|Blue whale very deep long low moan underwater, hydrophone recording
+gronlandbalinasi|hayvan|6|Bowhead whale singing underwater, warbling moans, hydrophone recording
+pembeyunus|hayvan|6|River dolphin clicks and whistles underwater, hydrophone recording
+tukuxi|hayvan|6|Dolphin breathing at the surface, puff of blowhole, then whistle
+manati|hayvan|6|Manatee squeaks and chirps underwater, hydrophone recording
+rengeyigi|hayvan|6|Reindeer grunting, low hoarse grunts, close up animal recording
+miskokuzu|hayvan|6|Musk ox deep roaring bellow and snort, close up animal recording
+kutupkurdu|hayvan|6|Wolf howling, single long clear howl, wildlife recording
+mogolkurdu|hayvan|6|Wolf pack howling together at night, wildlife recording
+kutuptilkisi|hayvan|6|Arctic fox barking, quick high pitched yaps, wildlife recording
+kiziltilki|hayvan|6|Red fox screaming call at night, hoarse scream, wildlife recording
+kutuptavsani|hayvan|6|Rabbit thumping foot on the ground and soft squeak, close up
+imparatorpengueni|hayvan|6|Emperor penguin trumpeting call, buzzing double voice, wildlife recording
+adelipengueni|hayvan|6|Penguin braying and squawking, harsh call, wildlife recording
+kanguru|hayvan|6|Kangaroo hissing cough and clicking, close up animal recording
+koala|hayvan|6|Koala bellowing, deep snoring grunts, close up wildlife recording
+emu|hayvan|6|Emu deep booming drum call and grunts, close up wildlife recording
+vombat|hayvan|6|Wombat hissing and grunting raspy, close up animal recording
+dingo|hayvan|6|Dingo howling, wild dog howl, wildlife recording
+bilbi|hayvan|6|Small rodent like animal sniffing and digging in soil, quiet squeaks, close up
+kuol|hayvan|6|Small marsupial hissing and screeching, aggressive, close up
+perentie|hayvan|6|Large lizard hissing loudly, close up
+devsican|hayvan|6|Rat squeaking and chittering, close up animal recording
+kaplan|hayvan|6|Tiger roaring, powerful aggressive roar, close up wildlife recording
+hintleopari|hayvan|6|Leopard growling and snarling, close up wildlife recording
+bulutluleopar|hayvan|6|Wild cat moaning yowl, long forest cat call, wildlife recording
+karleopari|hayvan|6|Snow leopard yowling, long loud mating call in the mountains, wildlife recording
+cital|hayvan|6|Spotted deer alarm call, sharp high pitched yelp bark, wildlife recording
+sambar|hayvan|6|Sambar deer alarm call, loud honking bark, wildlife recording
+barasingha|hayvan|6|Deer rutting bugle, braying bellow, wildlife recording
+sika|hayvan|6|Sika deer whistle scream, high pitched rising call, wildlife recording
+gaur|hayvan|6|Wild cattle deep lowing and snort, close up animal recording
+bizon|hayvan|6|Bison bellowing, deep rumbling growl, close up wildlife recording
+langur|hayvan|6|Langur monkey whooping call, forest, wildlife recording
+rhesus|hayvan|6|Macaque monkey screeching and cooing, wildlife recording
+nilgay|hayvan|6|Large antelope short guttural grunt, coughing roar, close up
+muntjak|hayvan|6|Muntjac barking deer, repeated loud dog like bark, wildlife recording
+dortboynuzlu|hayvan|6|Small antelope whistle snort, husky phronk alarm, close up
+dhole|hayvan|6|Dhole whistling call, wild dog whistle and yelps, wildlife recording
+altincakal|hayvan|6|Golden jackal howling and yapping at night, wildlife recording
+coyote|hayvan|6|Coyote howling and yipping, wildlife recording
+deve|hayvan|6|Camel groaning and grumbling, loud gurgling bellow, close up
+takhi|hayvan|6|Wild horse neighing, loud whinny, outdoors
+kulan|hayvan|6|Wild donkey braying, outdoors
+saiga|hayvan|6|Saiga antelope nasal roaring, low buzzing grunt through nose, wildlife recording
+dzeren|hayvan|6|Goat like antelope bleating, nasal bellow, outdoors
+argali|hayvan|6|Wild sheep ram snorting and deep bleat, outdoors
+kizilgeyik|hayvan|6|Red deer stag roaring in the rut, deep bellow, wildlife recording
+sigin|hayvan|6|Moose cow moaning call, long nasal bellow, wildlife recording
+yabandomuzu|hayvan|6|Wild boar grunting and squealing, close up
+vasak|hayvan|6|Lynx yowling, eerie loud wild cat call, wildlife recording
+puma|hayvan|6|Cougar screaming, mountain lion scream, wildlife recording
+jaguar|hayvan|6|Jaguar sawing roar, deep repeated guttural coughs, wildlife recording
+oselo|hayvan|6|Small wild cat growling and meowing, close up
+porsuk|hayvan|6|Badger growling and snuffling, close up animal recording
+kurtporsugu|hayvan|6|Wolverine growling and snarling fiercely, close up
+samur|hayvan|6|Marten chattering growl and squeak, small mammal, close up
+rakunkopegi|hayvan|6|Raccoon dog whining and growling softly, close up
+dagkecisi|hayvan|6|Mountain goat whistle alarm and bleat, wildlife recording
+yabankecisi|hayvan|6|Goat bleating loudly, outdoors in the mountains
+cengel|hayvan|6|Chamois hissing whistle alarm call, sharp wheezy whistle, mountains
+catalboynuz|hayvan|6|Pronghorn antelope snorting wheeze, quick descending snorts, close up
+goral|hayvan|6|Small mountain goat hissing sneeze alarm, sharp, close up
+miskgeyigi|hayvan|6|Small deer hissing snort and thin squeal, close up
+faregeyigi|hayvan|6|Tiny deer drumming hooves quickly on dry leaves, close up
+orangutan|hayvan|6|Orangutan long call, deep bubbling groans and bellows, rainforest
+hortumlumaymun|hayvan|6|Proboscis monkey nasal honking, loud honks, rainforest
+uluyanmaymun|hayvan|6|Howler monkey howling, deep loud roar, rainforest wildlife recording
+uakari|hayvan|6|Monkey chattering hic calls and cackling, rainforest
+halkakuyruk|hayvan|6|Ring tailed lemur wailing howl and mewing, wildlife recording
+sifaka|hayvan|6|Sifaka lemur sneezing shi fak call, sharp hiccup bark, close up
+ayay|hayvan|6|Aye aye nocturnal lemur creaking cry and tapping on wood, close up
+mirza|hayvan|6|Tiny nocturnal primate high pitched chirps and squeaks, close up
+fossa|hayvan|6|Cat like predator yowling and growling, close up
+mongoz|hayvan|6|Lemur grunting and clicking softly, nasal grunts, close up
+aguti|hayvan|6|Guinea pig like rodent alarm barks and squeals, close up
+paka|hayvan|6|Large rodent low growling rumble, tooth grinding, close up
+kapibara|hayvan|6|Capybara clicking, purring and barking, close up animal recording
+tapir|hayvan|6|Tapir high pitched whistle squeal, wildlife recording
+susamuru|hayvan|6|Giant otter screaming and squealing, wildlife recording by the river
+binturong|hayvan|6|Bearcat growling, hissing and chuckling, close up
+yilan|hayvan|6|Snake hissing, long threatening hiss, close up
+yarasa|hayvan|6|Bats squeaking and wings fluttering in a cave
+k_agacDamani|kucuk|7|Tree hyrax screaming at night, rising creaky shrieks, wildlife recording
+k_agustosBocegi|kucuk|7|Cicadas buzzing loudly in a tree, summer day, field recording
+k_hintAgustosBocegi|kucuk|7|Single cicada loud pulsing buzz, tropical forest, field recording
+k_bozkirCekirgesi|kucuk|7|Grasshopper chirping stridulation in dry grass, close up field recording
+k_alacaYalicapkini|kucuk|7|Pied kingfisher sharp rapid chirps, bird call by a lake, field recording
+k_ara|kucuk|7|Macaw parrot loud raucous squawks, rainforest, field recording
+k_asyaKoeli|kucuk|7|Asian koel calling, repeated rising ko-el bird call, field recording
+k_hintKukusu|kucuk|7|Koel cuckoo bird loud rising whistled call, repeated and accelerating, Indian forest
+k_avSaksagani|kucuk|7|Australian magpie warbling, fluting melodious bird song, field recording
+k_balikBaykusu|kucuk|7|Large owl very deep double hoot at night, forest, field recording
+k_puhu|kucuk|7|Eagle owl deep hooting at night, field recording
+k_karBaykusu|kucuk|7|Snowy owl hoarse barking hoots, field recording
+k_becTavugu|kucuk|7|Guinea fowl cackling alarm, harsh rattling calls, field recording
+k_bernacleKazi|kucuk|7|Barnacle geese barking yelps, flock flying over, field recording
+k_misirKazi|kucuk|7|Goose honking and hoarse hissing, close field recording
+k_bogaKurbagasi|kucuk|7|Bullfrog deep low croaks at night, pond, field recording
+k_kamisKurbagasi|kucuk|7|Tiny reed frogs whistling clear high notes at night, wetland, field recording
+k_cobanaldatan|kucuk|7|Nightjar bird whistling trembling song at night, field recording
+k_cuceFiravunfaresi|kucuk|7|Small mongoose chirping peeps and twitters, close up
+k_dagHorozu|kucuk|7|Grouse wings whirring and soft whistling, lekking in a mountain meadow, field recording
+k_devekusu|kucuk|7|Ostrich deep booming call, low hollow boom, field recording
+k_galago|kucuk|7|Bushbaby crying at night, child like wailing calls, field recording
+k_gergedanBoynuzgaga|kucuk|7|Hornbill loud honking gronk calls, rainforest, field recording
+k_yerBoynuzgagasi|kucuk|7|Ground hornbill deep booming notes, low rhythmic hoots, savanna, field recording
+k_goAway|kucuk|7|Bird nasal bleating go away call, harsh drawn out, savanna, field recording
+k_guneyDevPetreli|kucuk|7|Giant petrel seabird hoarse croaking and whinny, field recording
+k_guneyKutupKarabatagi|kucuk|7|Cormorant guttural croaking and honking at the colony, field recording
+k_karPetreli|kucuk|7|Seabird harsh chattering screech on a cliff, field recording
+k_ibibik|kucuk|7|Hoopoe calling, soft oop oop oop, field recording
+k_kakadu|kucuk|7|Cockatoo screeching loudly, harsh parrot screech, field recording
+k_karKirazkusu|kucuk|7|Small bunting singing short clear warbling song, tundra, field recording
+k_karaAgackakan|kucuk|7|Woodpecker drumming loudly on a tree trunk, forest, field recording
+k_karaSirtliCakal|kucuk|7|Jackal wailing howl and yaps at night, field recording
+k_kayaHyraksi|kucuk|7|Rock hyrax chattering and sharp barks, field recording
+k_kirmiziBoyunluDalgic|kucuk|7|Loon wailing call over a lake, field recording
+k_kolobus|kucuk|7|Colobus monkey deep rattling croaking roar, forest, field recording
+k_kookaburra|kucuk|7|Kookaburra laughing, loud bird laughter, field recording
+k_kralEider|kucuk|7|Eider duck cooing, soft low crooning, field recording
+k_kucukAlk|kucuk|7|Seabird colony trilling shrill chatter, little auks, field recording
+k_kutupSumrusu|kucuk|7|Arctic terns screeching, sharp kee-arr calls, field recording
+k_ucParmakliMarti|kucuk|7|Kittiwake gulls calling, nasal repeated cries on a sea cliff, field recording
+k_kuzgun|kucuk|7|Raven croaking, deep hoarse kronk calls, field recording
+k_lemming|kucuk|7|Small rodent sharp angry squeaks and chirps, close up
+k_maviTurako|kucuk|7|Large forest bird deep bubbling trill followed by loud clucks, rainforest, field recording
+k_turako|kucuk|7|Turaco bird hoarse croaking cawing calls in mountain forest, field recording
+k_muhabbetKusu|kucuk|7|Flock of budgerigars chattering and warbling, field recording
+k_pabucGaga|kucuk|7|Stork bill clattering, hollow rapid clapping, close field recording
+k_papirusGonolegi|kucuk|7|Tropical shrike clear bell like whistles, duet, papyrus swamp, field recording
+k_sakalliFok|kucuk|7|Bearded seal underwater song, long descending spiral trill, hydrophone recording
+k_suKaratavugu|kucuk|7|Small songbird sharp call and warbling next to a mountain stream, field recording
+k_sykesMaymunu|kucuk|7|Forest monkey loud pyow calls and chirps, field recording
+k_vervet|kucuk|7|Vervet monkey alarm chatter, rapid barks, field recording
+k_tacliTurna|kucuk|7|Crowned cranes honking, loud mellow two note calls, field recording
+k_telliTurna|kucuk|7|Cranes bugling, rattling trumpet calls in flight, field recording
+k_tarbagan|kucuk|7|Marmot sharp alarm whistle, repeated, mountain steppe, field recording
+k_tavusKusu|kucuk|7|Peacock calling, loud wailing cries, field recording
+k_ular|kucuk|7|Snowcock long rising curlew like whistle in high mountains, field recording
+h_alarm_impala|gundelik|4|Antelope explosive alarm snort, sharp nasal blast, close up
+h_alarm_zebra|gundelik|4|Zebra alarm bark and snort, startled, close up
+h_bogusma|gundelik|6|Animal struggle, predator growling and scuffling in dust, no screaming, wildlife documentary foley
+h_fil_hortum|gundelik|6|Elephant drinking, sucking water with its trunk and spraying, close up
+h_otlama|gundelik|6|Cow grazing, tearing and chewing grass, close up
+h_sirtlan_les|gundelik|6|Hyenas giggling and squabbling while feeding, close up wildlife recording
+h_suIcme|gundelik|6|Large animal drinking water, lapping and slurping at a pond, close up
+h_suaygiri_su|gundelik|6|Hippo surfacing, big exhale snort and water splashing
+h_timsah_dalis|gundelik|5|Large animal sliding into the water, heavy splash from the river bank
+h_yavru_aslan|gundelik|5|Lion cub mewing and small growls, close up
+h_yavru_fil|gundelik|5|Baby elephant small squeaky trumpet, close up
+h_yavru_zebra|gundelik|5|Foal whinnying, high pitched young horse, close up
+yangin_citirti|gundelik|6|Bush fire crackling, dry branches burning, close up
+kosu_toynak_toprak|kosu|5|Hooves galloping fast on dry dirt ground, close up foley
+kosu_toynak_ot|kosu|5|Horse galloping on soft grass, muffled hooves, foley
+kosu_toynak_su|kosu|5|Horse galloping through shallow water, hooves splashing, foley
+kosu_hafif_toprak|kosu|5|Small light hooves trotting quickly on dirt, goat running, foley
+kosu_hafif_ot|kosu|5|Small animal running lightly through grass, soft quick footfalls, foley
+kosu_hafif_su|kosu|5|Small animal running through shallow water, light quick splashes, foley
+kosu_agir_toprak|kosu|5|Very heavy animal running, deep thudding footsteps on dirt, elephant charge, foley
+kosu_agir_ot|kosu|5|Heavy animal running, deep muffled thumps on grassland, foley
+kosu_agir_su|kosu|5|Heavy animal charging through water, big deep splashes, foley
+kosu_pati_toprak|kosu|5|Big dog running, soft paws on dirt ground, quick footfalls, foley
+kosu_pati_ot|kosu|5|Dog running through grass, soft paws and rustling, foley
+kosu_pati_su|kosu|5|Dog running through shallow water, quick splashes, foley
+adim_ot|adim|8|Footsteps walking slowly on grass, single steps with pauses, close up foley
+adim_toprak|adim|8|Footsteps walking slowly on dirt path, boots, single steps with pauses, close up foley
+adim_camur|adim|8|Footsteps walking slowly in mud, squelching boots, single steps with pauses, close up foley
+adim_su|adim|8|Footsteps walking slowly through shallow water, single splashes with pauses, close up foley
+adim_kaya|adim|8|Footsteps walking slowly on rock, hiking boots on stone, single steps with pauses, close up foley
+adim_yaprak|adim|8|Footsteps walking slowly on dry leaves in a forest, single steps with pauses, close up foley
+adim_magara|adim|8|Footsteps walking slowly in a cave, stone floor with echo, single steps with pauses
+adim_kar|adim|8|Footsteps walking slowly in deep snow, crunching, single steps with pauses, close up foley
+adim_buz|adim|8|Footsteps walking slowly on ice, hard crunchy steps, single steps with pauses, close up foley
+kapi_bin|nesne|3|Off road car door opening then closing, foley
+kapi_in|nesne|2|Car door slam shut, outdoors, foley
+kurek|nesne|3|Rowing a wooden boat, oar stroke through water, close up foley
+dron_kalkis|nesne|4|Small quadcopter drone starting its propellers and taking off, spinning up
+dron_inis|nesne|4|Small quadcopter drone landing, propellers slowing down and stopping
+durbun_odak|nesne|1.5|Small camera lens focus ring turning, soft mechanical whirr, close up
+deklansor|nesne|1|DSLR camera shutter click, single photo, close up
+video_kamera|nesne|1.5|Video camera beep and record start, small electronic device
+kayit_bas|ui|1|Pressing a button on a tape recorder, single click, close up
+kayit_bit|ui|1|Tape recorder stop button, mechanical clunk, close up
+numune_sise|nesne|2|Small glass vial placed down and cork stopper pushed in, close up foley
+fener_tik|ui|0.8|Flashlight switch click, single click, close up
+tuzak_kur|nesne|3|Setting up a small metal box trap, mechanical clicks and spring, foley
+tasma|nesne|3|Buckling an animal collar, metal clasp and strap, small beep, foley
+tel_sok|nesne|3|Cutting wire with pliers and pulling metal wire loose, foley
+telsiz|nesne|2.5|Walkie talkie radio static burst with beep, no speech
+fermuar|nesne|2|Tent zipper opening, close up foley
+bildirim_mesaj|ui|1.2|Soft marimba two note message notification, short clean
+bildirim_gorev|ui|1.5|Warm kalimba three rising notes, task completed, short clean
+altin|ui|1.5|A few coins dropped into a pouch, short, foley
+seviye|ui|2.5|Kalimba and marimba short rising success melody, warm, African instruments
+kesif|ui|2.5|Kalimba shimmering flourish, sense of discovery, warm short
+menu_odak|ui|0.8|Single tiny soft wooden tap, interface tick
+menu_sec|ui|0.8|Single soft wood block tap, interface confirm
+menu_geri|ui|0.8|Single low soft wooden thud, interface back
+menu_sinir|ui|0.8|Two dull soft low taps on wood
+carpma|ui|1|Dull body bump into a tree trunk, single soft thud
+etkinles|ui|0.8|Single short woodblock click, dry and clean
+odak|ui|0.8|Single light finger tap on wood, very short and dry
+sinir|ui|0.8|Single short muted low drum hit, dry
+hata|ui|1|Short low muted double marimba note, error
+kritik|ui|1.5|Urgent two quick loud drum hits, warning, dry
+hedef|ui|1|Single short clear glockenspiel note, dry
+hedef_onde|ui|1.2|Two short rising marimba notes, clean and bright
+donus_tik|ui|0.8|Single ratchet click, dry mechanical tick
+sonar|ui|1|Single short soft sonar ping, clean
+gok|nesne|9|Thunder clap followed by long rolling thunder, storm in the savanna
+gok_uzak|nesne|7|Distant thunder rumbling low, far away
+yagmur_baslangic|nesne|6|First heavy raindrops falling on dry leaves and ground, rain beginning
+motor|dongu|10|Diesel off road car engine running at constant speed, steady engine drone, interior
+dron_dongu|dongu|10|Quadcopter drone hovering steadily, constant propeller buzz
+jenerator|dongu|14|Small petrol generator running steadily, constant engine hum outdoors
+kamp_ates|dongu|18|Campfire crackling gently at night, close up, steady
+selale|dongu|18|Waterfall constant roar in mountain forest, steady
+ortam_gunduz|ortam|31|African savanna daytime ambience, distant birds and light wind in dry grass, insects, stereo field recording
+ortam_gece|ortam|31|African savanna night ambience, crickets and insects, calm, stereo field recording
+ortam_safak|ortam|31|Dawn chorus in Africa, many birds singing at sunrise, stereo field recording
+ortam_aksam|ortam|31|African evening ambience, doves cooing and first crickets, calm, stereo field recording
+ortam_nehir|ortam|31|Wide river flowing gently, water lapping on the bank, stereo field recording
+ortam_dere|ortam|31|Small mountain stream babbling over stones, stereo field recording
+ortam_galeri|ortam|31|African riverine forest ambience, tropical birds and rustling leaves, stereo field recording
+ortam_kayalik|ortam|31|Wind blowing over rocky hills, gentle whistling, occasional swift birds, stereo field recording
+ortam_yagmur|ortam|31|Steady rain falling on grass and leaves, no thunder, stereo field recording
+ortam_yangin|ortam|31|Large bush fire burning, roaring flames and crackling grass, stereo recording
+ortam_magara|ortam|31|Cave ambience, slow water drips with echo, deep quiet air, stereo recording
+ortam_dag|ortam|31|African mountain cloud forest ambience, soft wind, dripping mist and sparse birds, stereo field recording
+ortam_bataklik|ortam|31|Papyrus swamp ambience, frogs, water birds and reeds rustling, stereo field recording
+ortam_tuzla|ortam|31|Salt lake with a large flamingo flock, soft goose like honking and wind, stereo field recording
+ortam_kutup|ortam|31|Arctic tundra wind, cold steady wind over snow, stereo field recording
+ortam_kutup_buz|ortam|31|Sea ice creaking and groaning, low cracks, cold wind, stereo field recording
+ortam_kutup_deniz|ortam|31|Cold arctic sea, small waves lapping on ice, stereo field recording
+ortam_kusyari|ortam|31|Seabird colony on a cliff, thousands of gulls and guillemots calling, waves below, stereo field recording
+ortam_tipi|ortam|31|Blizzard, strong howling wind and blowing snow, stereo field recording
+ortam_antarktika|ortam|31|Antarctic coast ambience, wind and gentle sea with drifting ice, stereo field recording
+ortam_penguen|ortam|31|Penguin colony, many penguins calling, stereo field recording
+ortam_calilik_gunduz|ortam|31|Australian outback daytime ambience, dry wind, flies and distant parrots, stereo field recording
+ortam_calilik_gece|ortam|31|Australian bush at night, crickets and distant frogs, stereo field recording
+ortam_billabong|ortam|31|Australian wetland ambience, frogs, ducks and calm water, stereo field recording
+ortam_hint_gunduz|ortam|31|Indian forest daytime ambience, bulbuls and barbets calling, warm, stereo field recording
+ortam_hint_gece|ortam|31|Indian jungle at night, dense crickets and insects, stereo field recording
+ortam_bozkir_gunduz|ortam|31|Mongolian steppe ambience, wind in grass and skylarks singing, stereo field recording
+ortam_bozkir_gece|ortam|31|Steppe at night, soft wind and sparse crickets, stereo field recording
+ortam_amazon_gunduz|ortam|31|Amazon rainforest daytime ambience, exotic birds and insects, humid, stereo field recording
+ortam_amazon_gece|ortam|31|Amazon rainforest at night, loud frogs and insects, stereo field recording
+ortam_borneo_gunduz|ortam|31|Borneo rainforest daytime ambience, cicadas and tropical birds, distant gibbons, stereo field recording
+ortam_borneo_gece|ortam|31|Borneo jungle at night, insects and tree frogs, stereo field recording
+ortam_madagaskar_gunduz|ortam|31|Madagascar forest daytime ambience, tropical birds and insects, stereo field recording
+ortam_madagaskar_gece|ortam|31|Madagascar forest at night, small frogs peeping and insects, stereo field recording
+ortam_yellowstone_gunduz|ortam|31|North American meadow and pine forest daytime ambience, songbirds and light wind, stereo field recording
+ortam_yellowstone_gece|ortam|31|North American pine forest at night, crickets and soft wind, distant owl, stereo field recording
+ortam_gayzer|ortam|31|Geothermal hot spring bubbling and steam hissing, stereo field recording
+ortam_sibirya_gunduz|ortam|31|Siberian taiga daytime ambience, wind in spruce trees, tits and nutcrackers, stereo field recording
+ortam_sibirya_gece|ortam|31|Taiga forest at night, quiet wind in conifers and distant owl, stereo field recording
+ortam_kackar_gunduz|ortam|31|Green mountain valley daytime ambience, songbirds, cuckoo and distant stream, stereo field recording
+ortam_kackar_gece|ortam|31|Mountain forest at night, crickets and a distant stream, stereo field recording

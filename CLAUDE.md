@@ -774,6 +774,13 @@ parmak sayısı; rn-taklit View onResponder* destekler; hızlı kaydırma sayfa 
   bağlı değildi (Expo sunucusu "no branches linked to the channel"); 15/17/18 Kasım APK'ları yalnız kendi içlerindeki JS'i çalıştırdı. expo-guncelleme.yml
   artık her yayında main, preview, production kanallarını main dalına bağlar. `.github/workflows/guncelleme-denetle.yml` (elle; kanal, sürüm) Expo'ya
   sorar: 200 + güncelleme kimliği = APK bunu alır. Bağlandıktan sonra android 200 döndü. Güncelleme açılışta iner, bir sonraki açılışta çalışır.
+- STABLE AUDIO 3 SES SETİ (26-27 Aralık 2026, Murat "baştan sona ful set olarak stable audio dan ses efektlerini üret"): 306 ayrı ses (assets/efekt'in
+  müzik dışındaki 341 dosyası) yeniden üretildi; kredisiz, bu ortamda (github Stability-AI/stable-audio-3 optimized/tflite, medium + same-l). Dosya adları ve
+  sesler.js aynı; düzeyler eski sesin düzeyine eşitlendi. `stable-audio` dalında; main'e Murat dinleyip onaylayınca alınır. Eski set: commit e5989fc assets/efekt.
+  araclar/stable-audio: liste*.txt (tarifler; aday no 1-4 liste, 11-13 liste-ek ve -ortam, 21-25 liste-ek3), toplu.py (üretim), puan.py (en iyi parçayı bulur, CLAP uyumu;
+  model Xenova/larger_clap_general dosyaları curl ile), sec.py (elle.txt "<ad> <aday no>" ezer), secilen.json, yerlestir.py <aday> secilen.json <eski sesler> [ad ...].
+  Aynı tarif + no aynı sesi yeniden üretir. Zayıf olabilir: yarasa, devekuşu, kutup ayısı, keşif, kritik, zebra alarmı, mavi balina. KULAKLA DİNLENMEDİ, telefonda denenmedi.
+  Lisans: Stability AI Community License; ticari kullanımda ücretsiz kayıt https://stability.ai/community-license
 - Tasarım brifinin 7 aşaması bitti. Sıradaki: Murat'ın Expo Go denemelerinden gelen geri bildirim; denge sayılarının onayı.
 
 ## Vahşi Topraklar (arşivde: arsiv/vahsi-topraklar/; yollar artık oraya göre)
